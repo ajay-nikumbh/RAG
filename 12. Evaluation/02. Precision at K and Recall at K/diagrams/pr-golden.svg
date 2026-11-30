@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 420" width="820" height="420" role="img" aria-labelledby="pr-golden-title pr-golden-desc">
+<title id="pr-golden-title">Mean Precision@K and Recall@K on the golden set</title>
+<desc id="pr-golden-desc">Real run on the 9 answerable questions of the 12.01 golden set: dense all-MiniLM-L6-v2 vs BM25.</desc>
+<rect width="820" height="420" fill="#ffffff"/>
+<rect x="0.5" y="0.5" width="819" height="419" rx="8" fill="none" stroke="#cecfcf"/>
+<text xml:space="preserve" x="24.0" y="32.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#161f34" text-anchor="start">Golden set: dense vs BM25 as K grows</text>
+<text xml:space="preserve" x="110.0" y="62.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#161f34" text-anchor="start">mean Precision@K</text>
+<line x1="110" y1="296" x2="370" y2="296" stroke="#161f34"/>
+<line x1="110" y1="76" x2="110" y2="296" stroke="#161f34"/>
+<line x1="110" y1="296.0" x2="370" y2="296.0" stroke="#cecfcf" stroke-width="0.8"/>
+<text xml:space="preserve" x="102.0" y="300.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="end">0.00</text>
+<line x1="110" y1="241.0" x2="370" y2="241.0" stroke="#cecfcf" stroke-width="0.8"/>
+<text xml:space="preserve" x="102.0" y="245.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="end">0.25</text>
+<line x1="110" y1="186.0" x2="370" y2="186.0" stroke="#cecfcf" stroke-width="0.8"/>
+<text xml:space="preserve" x="102.0" y="190.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="end">0.50</text>
+<line x1="110" y1="131.0" x2="370" y2="131.0" stroke="#cecfcf" stroke-width="0.8"/>
+<text xml:space="preserve" x="102.0" y="135.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="end">0.75</text>
+<line x1="110" y1="76.0" x2="370" y2="76.0" stroke="#cecfcf" stroke-width="0.8"/>
+<text xml:space="preserve" x="102.0" y="80.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="end">1.00</text>
+<text xml:space="preserve" x="110.0" y="314.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="middle">1</text>
+<text xml:space="preserve" x="175.0" y="314.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="middle">2</text>
+<text xml:space="preserve" x="240.0" y="314.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="middle">3</text>
+<text xml:space="preserve" x="305.0" y="314.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="middle">5</text>
+<text xml:space="preserve" x="370.0" y="314.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="middle">10</text>
+<text xml:space="preserve" x="240.0" y="332.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4f5d73" text-anchor="middle">K</text>
+<polyline points="110.0,76.0 175.0,173.7 240.0,214.6 305.0,247.2 370.0,271.6" fill="none" stroke="#0066cc" stroke-width="2.4"/>
+<circle cx="110.0" cy="76.0" r="3.5" fill="#0066cc"/>
+<circle cx="175.0" cy="173.7" r="3.5" fill="#0066cc"/>
+<circle cx="240.0" cy="214.6" r="3.5" fill="#0066cc"/>
+<circle cx="305.0" cy="247.2" r="3.5" fill="#0066cc"/>
+<circle cx="370.0" cy="271.6" r="3.5" fill="#0066cc"/>
+<polyline points="110.0,198.3 175.0,222.7 240.0,239.0 305.0,256.8 370.0,271.6" fill="none" stroke="#b8915a" stroke-width="2.4" stroke-dasharray="6,4"/>
+<circle cx="110.0" cy="198.3" r="3.5" fill="#b8915a"/>
+<circle cx="175.0" cy="222.7" r="3.5" fill="#b8915a"/>
+<circle cx="240.0" cy="239.0" r="3.5" fill="#b8915a"/>
+<circle cx="305.0" cy="256.8" r="3.5" fill="#b8915a"/>
+<circle cx="370.0" cy="271.6" r="3.5" fill="#b8915a"/>
+<text xml:space="preserve" x="500.0" y="62.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#161f34" text-anchor="start">mean Recall@K</text>
+<line x1="500" y1="296" x2="760" y2="296" stroke="#161f34"/>
+<line x1="500" y1="76" x2="500" y2="296" stroke="#161f34"/>
+<line x1="500" y1="296.0" x2="760" y2="296.0" stroke="#cecfcf" stroke-width="0.8"/>
+<text xml:space="preserve" x="492.0" y="300.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="end">0.00</text>
+<line x1="500" y1="241.0" x2="760" y2="241.0" stroke="#cecfcf" stroke-width="0.8"/>
+<text xml:space="preserve" x="492.0" y="245.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="end">0.25</text>
+<line x1="500" y1="186.0" x2="760" y2="186.0" stroke="#cecfcf" stroke-width="0.8"/>
+<text xml:space="preserve" x="492.0" y="190.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="end">0.50</text>
+<line x1="500" y1="131.0" x2="760" y2="131.0" stroke="#cecfcf" stroke-width="0.8"/>
+<text xml:space="preserve" x="492.0" y="135.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="end">0.75</text>
+<line x1="500" y1="76.0" x2="760" y2="76.0" stroke="#cecfcf" stroke-width="0.8"/>
+<text xml:space="preserve" x="492.0" y="80.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="end">1.00</text>
+<text xml:space="preserve" x="500.0" y="314.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="middle">1</text>
+<text xml:space="preserve" x="565.0" y="314.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="middle">2</text>
+<text xml:space="preserve" x="630.0" y="314.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="middle">3</text>
+<text xml:space="preserve" x="695.0" y="314.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="middle">5</text>
+<text xml:space="preserve" x="760.0" y="314.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="middle">10</text>
+<text xml:space="preserve" x="630.0" y="332.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4f5d73" text-anchor="middle">K</text>
+<polyline points="500.0,88.3 565.0,76.0 630.0,76.0 695.0,76.0 760.0,76.0" fill="none" stroke="#0066cc" stroke-width="2.4"/>
+<circle cx="500.0" cy="88.3" r="3.5" fill="#0066cc"/>
+<circle cx="565.0" cy="76.0" r="3.5" fill="#0066cc"/>
+<circle cx="630.0" cy="76.0" r="3.5" fill="#0066cc"/>
+<circle cx="695.0" cy="76.0" r="3.5" fill="#0066cc"/>
+<circle cx="760.0" cy="76.0" r="3.5" fill="#0066cc"/>
+<polyline points="500.0,210.4 565.0,173.7 630.0,149.3 695.0,124.8 760.0,76.0" fill="none" stroke="#b8915a" stroke-width="2.4" stroke-dasharray="6,4"/>
+<circle cx="500.0" cy="210.4" r="3.5" fill="#b8915a"/>
+<circle cx="565.0" cy="173.7" r="3.5" fill="#b8915a"/>
+<circle cx="630.0" cy="149.3" r="3.5" fill="#b8915a"/>
+<circle cx="695.0" cy="124.8" r="3.5" fill="#b8915a"/>
+<circle cx="760.0" cy="76.0" r="3.5" fill="#b8915a"/>
+<line x1="24" y1="368" x2="50" y2="368" stroke="#0066cc" stroke-width="2.4"/>
+<text xml:space="preserve" x="58.0" y="372.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4f5d73" text-anchor="start">dense (all-MiniLM-L6-v2)</text>
+<line x1="258.8" y1="368" x2="284.8" y2="368" stroke="#b8915a" stroke-width="2.4" stroke-dasharray="5,4"/>
+<text xml:space="preserve" x="292.8" y="372.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4f5d73" text-anchor="start">BM25</text>
+<text xml:space="preserve" x="24.0" y="400.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4f5d73" text-anchor="start">Most questions have one relevant chunk, so precision must fall as K grows even for a perfect ranking.</text>
+</svg>

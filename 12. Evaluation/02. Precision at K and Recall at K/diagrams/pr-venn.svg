@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 400" width="820" height="400" role="img" aria-labelledby="pr-venn-title pr-venn-desc">
+<title id="pr-venn-title">Relevant set and retrieved Top-5</title>
+<desc id="pr-venn-desc">R = {D1, D3, D5, D8}, Top-5 = {D1, D2, D3, D4, D9}: TP = D1, D3; FP = D2, D4, D9; FN = D5, D8. P@5 = 0.4, R@5 = 0.5.</desc>
+<rect width="820" height="400" fill="#ffffff"/>
+<rect x="0.5" y="0.5" width="819" height="399" rx="8" fill="none" stroke="#cecfcf"/>
+<text xml:space="preserve" x="24.0" y="32.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#161f34" text-anchor="start">TP, FP and FN as two overlapping sets</text>
+<circle cx="240" cy="205" r="135" fill="#7c8f6f" fill-opacity="0.18" stroke="#7c8f6f" stroke-width="2"/>
+<circle cx="410" cy="205" r="135" fill="#0066cc" fill-opacity="0.14" stroke="#0066cc" stroke-width="2"/>
+<text xml:space="preserve" x="170.0" y="62.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#7c8f6f" text-anchor="middle">relevant R (|R| = 4)</text>
+<text xml:space="preserve" x="480.0" y="62.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#0066cc" text-anchor="middle">retrieved Top-5 (K = 5)</text>
+<text xml:space="preserve" x="165.0" y="197.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#161f34" text-anchor="middle">D5   D8</text>
+<text xml:space="preserve" x="165.0" y="221.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#4f5d73" text-anchor="middle">FN = 2</text>
+<text xml:space="preserve" x="325.0" y="197.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#161f34" text-anchor="middle">D1   D3</text>
+<text xml:space="preserve" x="325.0" y="221.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#4f5d73" text-anchor="middle">TP = 2</text>
+<text xml:space="preserve" x="490.0" y="197.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#161f34" text-anchor="middle">D2   D4   D9</text>
+<text xml:space="preserve" x="490.0" y="221.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#4f5d73" text-anchor="middle">FP = 3</text>
+<text xml:space="preserve" x="570.0" y="300.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" fill="#0066cc" text-anchor="start">P@5 = TP / K = 2 / 5 = 0.4</text>
+<text xml:space="preserve" x="570.0" y="324.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" fill="#7c8f6f" text-anchor="start">R@5 = TP / |R| = 2 / 4 = 0.5</text>
+<text xml:space="preserve" x="24.0" y="382.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4f5d73" text-anchor="start">Everything outside both circles is a true negative: usually millions of chunks, so it is left out of both metrics.</text>
+</svg>
