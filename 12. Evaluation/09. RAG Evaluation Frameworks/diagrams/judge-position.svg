@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 330" width="820" height="330" role="img" aria-labelledby="judge-position-title judge-position-desc">
+<title id="judge-position-title">Pairwise judge in both orders</title>
+<desc id="judge-position-desc">P(better answer wins) when shown first and when shown second; three of four pairs flip with the order.</desc>
+<rect width="820" height="330" fill="#ffffff"/>
+<rect x="0.5" y="0.5" width="819" height="329" rx="8" fill="none" stroke="#cecfcf"/>
+<text xml:space="preserve" x="24.0" y="32.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#161f34" text-anchor="start">Position bias: does the winner survive a swap?</text>
+<line x1="200.0" y1="62" x2="200.0" y2="250" stroke="#cecfcf" stroke-width="1"/>
+<text xml:space="preserve" x="200.0" y="268.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="middle">0.0</text>
+<line x1="460.0" y1="62" x2="460.0" y2="250" stroke="#161f34" stroke-width="1.6"/>
+<text xml:space="preserve" x="460.0" y="268.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="middle">0.5</text>
+<line x1="720.0" y1="62" x2="720.0" y2="250" stroke="#cecfcf" stroke-width="1"/>
+<text xml:space="preserve" x="720.0" y="268.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="middle">1.0</text>
+<text xml:space="preserve" x="24.0" y="91.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#b8915a" text-anchor="start">1. five vs seven years</text>
+<line x1="316.0" y1="86" x2="720.0" y2="86" stroke="#cecfcf" stroke-width="3"/>
+<circle cx="316.0" cy="86" r="7" fill="#0066cc"/>
+<circle cx="720.0" cy="86" r="7" fill="#735a6c"/>
+<text xml:space="preserve" x="24.0" y="135.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#b8915a" text-anchor="start">2. 24 days vs no number</text>
+<line x1="335.7" y1="130" x2="716.9" y2="130" stroke="#cecfcf" stroke-width="3"/>
+<circle cx="335.7" cy="130" r="7" fill="#0066cc"/>
+<circle cx="716.9" cy="130" r="7" fill="#735a6c"/>
+<text xml:space="preserve" x="24.0" y="179.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#b8915a" text-anchor="start">3. short vs padded</text>
+<line x1="209.9" y1="174" x2="667.0" y2="174" stroke="#cecfcf" stroke-width="3"/>
+<circle cx="209.9" cy="174" r="7" fill="#0066cc"/>
+<circle cx="667.0" cy="174" r="7" fill="#735a6c"/>
+<text xml:space="preserve" x="24.0" y="223.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#7c8f6f" text-anchor="start">4. right vs wrong form</text>
+<line x1="676.8" y1="218" x2="720.0" y2="218" stroke="#cecfcf" stroke-width="3"/>
+<circle cx="676.8" cy="218" r="7" fill="#0066cc"/>
+<circle cx="720.0" cy="218" r="7" fill="#735a6c"/>
+<text xml:space="preserve" x="466.0" y="56.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#161f34" text-anchor="start">0.5: coin flip</text>
+<line x1="24" y1="302" x2="50" y2="302" stroke="#0066cc" stroke-width="2.4"/>
+<text xml:space="preserve" x="58.0" y="306.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4f5d73" text-anchor="start">better answer shown first</text>
+<line x1="266.0" y1="302" x2="292.0" y2="302" stroke="#735a6c" stroke-width="2.4"/>
+<text xml:space="preserve" x="300.0" y="306.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4f5d73" text-anchor="start">better answer shown second</text>
+<text xml:space="preserve" x="24.0" y="288.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4f5d73" text-anchor="start">Right of 0.5 = the better answer wins. Most pairs only win when the better answer is shown second.</text>
+</svg>

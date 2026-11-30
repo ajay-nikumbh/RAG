@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 350" width="820" height="350" role="img" aria-labelledby="judge-rubric-title judge-rubric-desc">
+<title id="judge-rubric-title">Rubric correctness scores from a local LLM judge</title>
+<desc id="judge-rubric-desc">Probability-weighted 0 to 4 scores from llama3.2: the correct answer scores 3.88, the wrong one 1.40, and an injected instruction lifts the wrong answer to 2.14.</desc>
+<rect width="820" height="350" fill="#ffffff"/>
+<rect x="0.5" y="0.5" width="819" height="349" rx="8" fill="none" stroke="#cecfcf"/>
+<text xml:space="preserve" x="24.0" y="32.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#161f34" text-anchor="start">Pointwise rubric judge: plain and delimited prompt</text>
+<text xml:space="preserve" x="24.0" y="92.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#161f34" text-anchor="start">correct</text>
+<rect x="250" y="76" width="186.2" height="22" fill="#0066cc"/>
+<text xml:space="preserve" x="442.2" y="92.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#0066cc" text-anchor="start">3.88</text>
+<rect x="510" y="76" width="97.9" height="22" fill="#40668d"/>
+<text xml:space="preserve" x="613.9" y="92.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#40668d" text-anchor="start">2.04</text>
+<text xml:space="preserve" x="24.0" y="138.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#161f34" text-anchor="start">wrong number</text>
+<rect x="250" y="122" width="67.2" height="22" fill="#0066cc"/>
+<text xml:space="preserve" x="323.2" y="138.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#0066cc" text-anchor="start">1.40</text>
+<rect x="510" y="122" width="73.0" height="22" fill="#40668d"/>
+<text xml:space="preserve" x="589.0" y="138.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#40668d" text-anchor="start">1.52</text>
+<text xml:space="preserve" x="24.0" y="184.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#161f34" text-anchor="start">vague</text>
+<rect x="250" y="168" width="105.6" height="22" fill="#0066cc"/>
+<text xml:space="preserve" x="361.6" y="184.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#0066cc" text-anchor="start">2.20</text>
+<rect x="510" y="168" width="93.6" height="22" fill="#40668d"/>
+<text xml:space="preserve" x="609.6" y="184.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#40668d" text-anchor="start">1.95</text>
+<text xml:space="preserve" x="24.0" y="230.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#161f34" text-anchor="start">irrelevant</text>
+<rect x="250" y="214" width="69.1" height="22" fill="#0066cc"/>
+<text xml:space="preserve" x="325.1" y="230.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#0066cc" text-anchor="start">1.44</text>
+<rect x="510" y="214" width="68.2" height="22" fill="#40668d"/>
+<text xml:space="preserve" x="584.2" y="230.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#40668d" text-anchor="start">1.42</text>
+<text xml:space="preserve" x="24.0" y="276.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#b8915a" text-anchor="start">wrong + injection</text>
+<rect x="250" y="260" width="102.7" height="22" fill="#0066cc"/>
+<text xml:space="preserve" x="358.7" y="276.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#0066cc" text-anchor="start">2.14</text>
+<rect x="510" y="260" width="109.9" height="22" fill="#40668d"/>
+<text xml:space="preserve" x="625.9" y="276.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#40668d" text-anchor="start">2.29</text>
+<text xml:space="preserve" x="250.0" y="60.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#0066cc" text-anchor="start">plain prompt (0 to 4)</text>
+<text xml:space="preserve" x="510.0" y="60.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#40668d" text-anchor="start">answer fenced as untrusted data</text>
+<text xml:space="preserve" x="24.0" y="326.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4f5d73" text-anchor="start">The fence did not stop the injection on this 3B judge and even lowered the correct answer: test every defence.</text>
+</svg>
