@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 380" width="820" height="380" role="img" aria-labelledby="gen-semsim-title gen-semsim-desc">
+<title id="gen-semsim-title">Embedding similarity of wrong and right answer pairs</title>
+<desc id="gen-semsim-desc">all-MiniLM-L6-v2 cosine: wrong numbers, units and negation still score 0.75 to 0.97; a correct paraphrase scores 0.86.</desc>
+<rect width="820" height="380" fill="#ffffff"/>
+<rect x="0.5" y="0.5" width="819" height="379" rx="8" fill="none" stroke="#cecfcf"/>
+<text xml:space="preserve" x="24.0" y="32.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#161f34" text-anchor="start">High similarity does not mean correct</text>
+<text xml:space="preserve" x="24.0" y="78.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#b8915a" text-anchor="start">wrong number</text>
+<text xml:space="preserve" x="24.0" y="96.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="start">"The threshold is 0.01%."  vs  "The threshold is 0.1%."</text>
+<rect x="610" y="68" width="135.7" height="20" fill="#b8915a"/>
+<text xml:space="preserve" x="751.7" y="83.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#b8915a" text-anchor="start">0.969</text>
+<text xml:space="preserve" x="24.0" y="130.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#b8915a" text-anchor="start">wrong number</text>
+<text xml:space="preserve" x="24.0" y="148.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="start">"Organizations must retain records for five years."  vs  "Organizations must retain records for seven years."</text>
+<rect x="610" y="120" width="129.2" height="20" fill="#b8915a"/>
+<text xml:space="preserve" x="745.2" y="135.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#b8915a" text-anchor="start">0.923</text>
+<text xml:space="preserve" x="24.0" y="182.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#b8915a" text-anchor="start">wrong unit</text>
+<text xml:space="preserve" x="24.0" y="200.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="start">"The limit is 5 mg/L."  vs  "The limit is 5 g/L."</text>
+<rect x="610" y="172" width="104.9" height="20" fill="#b8915a"/>
+<text xml:space="preserve" x="720.9" y="187.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#b8915a" text-anchor="start">0.749</text>
+<text xml:space="preserve" x="24.0" y="234.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#b8915a" text-anchor="start">negation</text>
+<text xml:space="preserve" x="24.0" y="252.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="start">"Employees must submit the form."  vs  "Employees must not submit the form."</text>
+<rect x="610" y="224" width="107.1" height="20" fill="#b8915a"/>
+<text xml:space="preserve" x="723.1" y="239.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#b8915a" text-anchor="start">0.765</text>
+<text xml:space="preserve" x="24.0" y="286.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#7c8f6f" text-anchor="start">correct paraphrase</text>
+<text xml:space="preserve" x="24.0" y="304.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="start">"Organizations must retain records for five years."  vs  "Records have to be preserved for a period of five years."</text>
+<rect x="610" y="276" width="120.1" height="20" fill="#7c8f6f"/>
+<text xml:space="preserve" x="736.1" y="291.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#7c8f6f" text-anchor="start">0.858</text>
+<text xml:space="preserve" x="24.0" y="356.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4f5d73" text-anchor="start">Gold = factually wrong pair, green = correct paraphrase. Numbers, units and negation need exact checks.</text>
+</svg>

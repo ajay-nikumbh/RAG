@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 340" width="820" height="340" role="img" aria-labelledby="gen-judge-title gen-judge-desc">
+<title id="gen-judge-title">Calibrated LLM judge: P(yes) for labelled pairs and golden answers</title>
+<desc id="gen-judge-desc">Threshold 0.7 separates 7 of 8 labelled pairs, but three faithful golden answers with longer contexts fall below it.</desc>
+<rect width="820" height="340" fill="#ffffff"/>
+<rect x="0.5" y="0.5" width="819" height="339" rx="8" fill="none" stroke="#cecfcf"/>
+<text xml:space="preserve" x="24.0" y="32.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#161f34" text-anchor="start">An LLM judge needs its own evaluation</text>
+<line x1="120.0" y1="70" x2="120.0" y2="250" stroke="#cecfcf" stroke-width="0.8"/>
+<text xml:space="preserve" x="120.0" y="268.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="middle">0.00</text>
+<line x1="280.0" y1="70" x2="280.0" y2="250" stroke="#cecfcf" stroke-width="0.8"/>
+<text xml:space="preserve" x="280.0" y="268.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="middle">0.25</text>
+<line x1="440.0" y1="70" x2="440.0" y2="250" stroke="#cecfcf" stroke-width="0.8"/>
+<text xml:space="preserve" x="440.0" y="268.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="middle">0.50</text>
+<line x1="600.0" y1="70" x2="600.0" y2="250" stroke="#cecfcf" stroke-width="0.8"/>
+<text xml:space="preserve" x="600.0" y="268.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="middle">0.75</text>
+<line x1="760.0" y1="70" x2="760.0" y2="250" stroke="#cecfcf" stroke-width="0.8"/>
+<text xml:space="preserve" x="760.0" y="268.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="middle">1.00</text>
+<line x1="568.0" y1="64" x2="568.0" y2="256" stroke="#161f34" stroke-width="2" stroke-dasharray="5,4"/>
+<text xml:space="preserve" x="574.0" y="64.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#161f34" text-anchor="start">threshold 0.7</text>
+<text xml:space="preserve" x="24.0" y="112.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#161f34" text-anchor="start">labelled pairs</text>
+<circle cx="580.8" cy="108" r="6" fill="#7c8f6f"/>
+<circle cx="598.1" cy="124" r="6" fill="#b8915a"/>
+<circle cx="626.2" cy="108" r="6" fill="#7c8f6f"/>
+<circle cx="314.6" cy="124" r="6" fill="#b8915a"/>
+<circle cx="601.9" cy="108" r="6" fill="#7c8f6f"/>
+<circle cx="318.4" cy="124" r="6" fill="#b8915a"/>
+<circle cx="615.4" cy="108" r="6" fill="#7c8f6f"/>
+<circle cx="236.5" cy="124" r="6" fill="#b8915a"/>
+<text xml:space="preserve" x="24.0" y="210.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#161f34" text-anchor="start">golden answers</text>
+<circle cx="558.4" cy="206" r="6" fill="#7c8f6f"/>
+<circle cx="553.9" cy="206" r="6" fill="#7c8f6f"/>
+<circle cx="647.4" cy="206" r="6" fill="#7c8f6f"/>
+<circle cx="590.4" cy="206" r="6" fill="#7c8f6f"/>
+<circle cx="626.2" cy="206" r="6" fill="#7c8f6f"/>
+<circle cx="626.9" cy="206" r="6" fill="#7c8f6f"/>
+<circle cx="650.6" cy="206" r="6" fill="#7c8f6f"/>
+<circle cx="555.8" cy="206" r="6" fill="#7c8f6f"/>
+<text xml:space="preserve" x="24.0" y="238.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#b8915a" text-anchor="start">faithful golden answers below the threshold: Q01 0.685, Q02 0.678, Q10 0.681</text>
+<line x1="24" y1="312" x2="50" y2="312" stroke="#7c8f6f" stroke-width="2.4"/>
+<text xml:space="preserve" x="58.0" y="316.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4f5d73" text-anchor="start">truly supported</text>
+<line x1="194.0" y1="312" x2="220.0" y2="312" stroke="#b8915a" stroke-width="2.4"/>
+<text xml:space="preserve" x="228.0" y="316.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4f5d73" text-anchor="start">truly unsupported</text>
+<text xml:space="preserve" x="24.0" y="296.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4f5d73" text-anchor="start">P(yes) = probability of 'yes' vs 'no' as the next token of llama3.2 (3B), local run.</text>
+</svg>
