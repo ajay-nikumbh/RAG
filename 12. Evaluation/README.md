@@ -2,7 +2,7 @@
 
 # 12 · Evaluation
 
-<img src="https://img.shields.io/badge/Chapters-11-6366F1?style=for-the-badge" alt="chapters"/> <img src="https://img.shields.io/badge/Notes%20done-5-10B981?style=for-the-badge" alt="done"/>
+<img src="https://img.shields.io/badge/Chapters-11-6366F1?style=for-the-badge" alt="chapters"/> <img src="https://img.shields.io/badge/Notes%20done-6-10B981?style=for-the-badge" alt="done"/>
 
 **Measuring retrieval and generation, and finding where a wrong answer came from.**
 
@@ -46,7 +46,7 @@ flowchart TB
 <tr><td align="center">03</td><td><a href="03.%20Hit%20Rate%20Success%20at%20K/notes/03.%20Hit%20Rate%20Success%20at%20K.md"><b>Hit Rate Success at K</b></a></td><td>Hit rate, Success@K, when a single hit is enough</td><td align="center">Medium</td><td align="center"><a href="03.%20Hit%20Rate%20Success%20at%20K/notes/03.%20Hit%20Rate%20Success%20at%20K.md">Read</a></td><td align="center">-</td><td align="center">Done</td></tr>
 <tr><td align="center">04</td><td><a href="04.%20MRR%20Mean%20Reciprocal%20Rank/notes/04.%20MRR%20Mean%20Reciprocal%20Rank.md"><b>MRR Mean Reciprocal Rank</b></a></td><td>Reciprocal rank, MRR across queries</td><td align="center">High</td><td align="center"><a href="04.%20MRR%20Mean%20Reciprocal%20Rank/notes/04.%20MRR%20Mean%20Reciprocal%20Rank.md">Read</a></td><td align="center">-</td><td align="center">Done</td></tr>
 <tr><td align="center">05</td><td><a href="05.%20MAP%20Mean%20Average%20Precision/notes/05.%20MAP%20Mean%20Average%20Precision.md"><b>MAP Mean Average Precision</b></a></td><td>Average precision, MAP across queries</td><td align="center">Medium</td><td align="center"><a href="05.%20MAP%20Mean%20Average%20Precision/notes/05.%20MAP%20Mean%20Average%20Precision.md">Read</a></td><td align="center">-</td><td align="center">Done</td></tr>
-<tr><td align="center">06</td><td><b>NDCG</b></td><td>Graded relevance, DCG, IDCG, NDCG@K</td><td align="center">High</td><td align="center">-</td><td align="center">-</td><td align="center">Planned</td></tr>
+<tr><td align="center">06</td><td><a href="06.%20NDCG/notes/06.%20NDCG.md"><b>NDCG</b></a></td><td>Graded relevance, DCG, IDCG, NDCG@K</td><td align="center">High</td><td align="center"><a href="06.%20NDCG/notes/06.%20NDCG.md">Read</a></td><td align="center">-</td><td align="center">Done</td></tr>
 <tr><td align="center">07</td><td><b>Compare Retrieval Strategies</b></td><td>BM25 vs dense vs weighted vs RRF vs reranker on Recall, MRR, NDCG, latency, cost</td><td align="center">Medium</td><td align="center">-</td><td align="center">-</td><td align="center">Planned</td></tr>
 <tr><td align="center">08</td><td><b>Generation Metrics</b></td><td>Faithfulness, groundedness, hallucination rate</td><td align="center">Medium</td><td align="center">-</td><td align="center">-</td><td align="center">Planned</td></tr>
 <tr><td align="center">09</td><td><b>RAG Evaluation Frameworks</b></td><td>RAGAS, DeepEval, TruLens, LLM-as-a-judge</td><td align="center">Medium</td><td align="center">-</td><td align="center">-</td><td align="center">Planned</td></tr>

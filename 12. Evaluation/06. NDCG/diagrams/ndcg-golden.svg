@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 500" width="820" height="500" role="img" aria-labelledby="ndcg-golden-title ndcg-golden-desc">
+<title id="ndcg-golden-title">NDCG@5 per graded question for three systems</title>
+<desc id="ndcg-golden-desc">Real run on 5 graded questions over the 12-chunk handbook, exponential gain: dense, BM25 and BM25 reranked by the dense model.</desc>
+<rect width="820" height="500" fill="#ffffff"/>
+<rect x="0.5" y="0.5" width="819" height="499" rx="8" fill="none" stroke="#cecfcf"/>
+<text xml:space="preserve" x="24.0" y="32.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#161f34" text-anchor="start">Graded golden set: NDCG@5 (exponential gain)</text>
+<line x1="230.0" y1="62" x2="230.0" y2="420" stroke="#cecfcf" stroke-width="0.8"/>
+<text xml:space="preserve" x="230.0" y="56.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="middle">0.0</text>
+<line x1="395.0" y1="62" x2="395.0" y2="420" stroke="#cecfcf" stroke-width="0.8"/>
+<text xml:space="preserve" x="395.0" y="56.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="middle">0.5</text>
+<line x1="560.0" y1="62" x2="560.0" y2="420" stroke="#cecfcf" stroke-width="0.8"/>
+<text xml:space="preserve" x="560.0" y="56.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="middle">1.0</text>
+<text xml:space="preserve" x="24.0" y="84.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#161f34" text-anchor="start">G1  (3 graded chunks)</text>
+<rect x="230" y="70" width="330.0" height="14" fill="#0066cc"/>
+<text xml:space="preserve" x="570.0" y="82.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#0066cc" text-anchor="start">1.000  grades [3, 2, 1, 0, 0]</text>
+<rect x="230" y="90" width="275.6" height="14" fill="#b8915a"/>
+<text xml:space="preserve" x="570.0" y="102.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#b8915a" text-anchor="start">0.835  grades [2, 3, 0, 1, 0]</text>
+<rect x="230" y="110" width="330.0" height="14" fill="#7c8f6f"/>
+<text xml:space="preserve" x="570.0" y="122.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#7c8f6f" text-anchor="start">1.000  grades [3, 2, 1, 0, 0]</text>
+<text xml:space="preserve" x="24.0" y="154.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#161f34" text-anchor="start">G2  (3 graded chunks)</text>
+<rect x="230" y="140" width="309.9" height="14" fill="#0066cc"/>
+<text xml:space="preserve" x="570.0" y="152.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#0066cc" text-anchor="start">0.939  grades [3, 1, 0, 0, 0]</text>
+<rect x="230" y="160" width="163.7" height="14" fill="#b8915a"/>
+<text xml:space="preserve" x="570.0" y="172.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#b8915a" text-anchor="start">0.496  grades [0, 1, 0, 3, 1]</text>
+<rect x="230" y="180" width="309.9" height="14" fill="#7c8f6f"/>
+<text xml:space="preserve" x="570.0" y="192.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#7c8f6f" text-anchor="start">0.939  grades [3, 1, 0, 0, 0]</text>
+<text xml:space="preserve" x="24.0" y="224.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#161f34" text-anchor="start">G3  (1 graded chunks)</text>
+<rect x="230" y="210" width="330.0" height="14" fill="#0066cc"/>
+<text xml:space="preserve" x="570.0" y="222.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#0066cc" text-anchor="start">1.000  grades [3, 0, 0, 0, 0]</text>
+<rect x="230" y="230" width="330.0" height="14" fill="#b8915a"/>
+<text xml:space="preserve" x="570.0" y="242.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#b8915a" text-anchor="start">1.000  grades [3, 0, 0, 0, 0]</text>
+<rect x="230" y="250" width="330.0" height="14" fill="#7c8f6f"/>
+<text xml:space="preserve" x="570.0" y="262.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#7c8f6f" text-anchor="start">1.000  grades [3, 0, 0, 0, 0]</text>
+<text xml:space="preserve" x="24.0" y="294.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#161f34" text-anchor="start">G4  (2 graded chunks)</text>
+<rect x="230" y="280" width="303.6" height="14" fill="#0066cc"/>
+<text xml:space="preserve" x="570.0" y="292.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#0066cc" text-anchor="start">0.920  grades [3, 0, 3, 0, 0]</text>
+<rect x="230" y="300" width="1.5" height="14" fill="#b8915a"/>
+<text xml:space="preserve" x="570.0" y="312.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#b8915a" text-anchor="start">0.000  grades [0, 0, 0, 0, 0]</text>
+<rect x="230" y="320" width="202.3" height="14" fill="#7c8f6f"/>
+<text xml:space="preserve" x="570.0" y="332.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#7c8f6f" text-anchor="start">0.613  grades [3, 0, 0, 0, 0]</text>
+<text xml:space="preserve" x="24.0" y="364.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#161f34" text-anchor="start">G5  (7 graded chunks)</text>
+<rect x="230" y="350" width="208.2" height="14" fill="#0066cc"/>
+<text xml:space="preserve" x="570.0" y="362.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#0066cc" text-anchor="start">0.631  grades [1, 1, 2, 2, 2]</text>
+<rect x="230" y="370" width="179.9" height="14" fill="#b8915a"/>
+<text xml:space="preserve" x="570.0" y="382.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#b8915a" text-anchor="start">0.545  grades [1, 2, 2, 1, 0]</text>
+<rect x="230" y="390" width="208.2" height="14" fill="#7c8f6f"/>
+<text xml:space="preserve" x="570.0" y="402.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#7c8f6f" text-anchor="start">0.631  grades [1, 1, 2, 2, 2]</text>
+<line x1="24" y1="442" x2="50" y2="442" stroke="#0066cc" stroke-width="2.4"/>
+<text xml:space="preserve" x="58.0" y="446.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4f5d73" text-anchor="start">dense</text>
+<line x1="122.0" y1="442" x2="148.0" y2="442" stroke="#b8915a" stroke-width="2.4"/>
+<text xml:space="preserve" x="156.0" y="446.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4f5d73" text-anchor="start">bm25</text>
+<line x1="212.8" y1="442" x2="238.8" y2="442" stroke="#7c8f6f" stroke-width="2.4"/>
+<text xml:space="preserve" x="246.8" y="446.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4f5d73" text-anchor="start">bm25 + rerank</text>
+<text xml:space="preserve" x="24.0" y="478.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4f5d73" text-anchor="start">Grades: 3 answers the question, 2 strong support, 1 topical, 0 not relevant.</text>
+</svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 350" width="820" height="350" role="img" aria-labelledby="ndcg-dcg-steps-title ndcg-dcg-steps-desc">
+<title id="ndcg-dcg-steps-title">DCG of the actual ranking and of the ideal ranking</title>
+<desc id="ndcg-dcg-steps-desc">Grades 3, 2, 0, 1, 0 give DCG@5 = 4.693; the ideal order 3, 2, 1, 0, 0 gives IDCG@5 = 4.762; NDCG@5 = 0.986.</desc>
+<rect width="820" height="350" fill="#ffffff"/>
+<rect x="0.5" y="0.5" width="819" height="349" rx="8" fill="none" stroke="#cecfcf"/>
+<text xml:space="preserve" x="24.0" y="32.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#161f34" text-anchor="start">DCG = sum of gain / log2(rank + 1)</text>
+<text xml:space="preserve" x="24.0" y="68.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#161f34" text-anchor="start">actual ranking:  DCG@5 = 4.693</text>
+<line x1="24" y1="250" x2="394" y2="250" stroke="#161f34"/>
+<rect x="42" y="130.0" width="26" height="120.0" fill="#0066cc" opacity="0.25"/>
+<rect x="70" y="130.0" width="26" height="120.0" fill="#0066cc"/>
+<text xml:space="preserve" x="69.0" y="268.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="middle">rank 1</text>
+<text xml:space="preserve" x="69.0" y="284.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#161f34" text-anchor="middle">grade 3</text>
+<text xml:space="preserve" x="83.0" y="124.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#0066cc" text-anchor="middle">3.000</text>
+<rect x="116" y="170.0" width="26" height="80.0" fill="#0066cc" opacity="0.25"/>
+<rect x="144" y="199.5" width="26" height="50.5" fill="#0066cc"/>
+<text xml:space="preserve" x="143.0" y="268.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="middle">rank 2</text>
+<text xml:space="preserve" x="143.0" y="284.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#161f34" text-anchor="middle">grade 2</text>
+<text xml:space="preserve" x="157.0" y="193.5" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#0066cc" text-anchor="middle">1.262</text>
+<rect x="190" y="250.0" width="26" height="0.0" fill="#0066cc" opacity="0.25"/>
+<rect x="218" y="250.0" width="26" height="0.0" fill="#0066cc"/>
+<text xml:space="preserve" x="217.0" y="268.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="middle">rank 3</text>
+<text xml:space="preserve" x="217.0" y="284.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#161f34" text-anchor="middle">grade 0</text>
+<rect x="264" y="210.0" width="26" height="40.0" fill="#0066cc" opacity="0.25"/>
+<rect x="292" y="232.8" width="26" height="17.2" fill="#0066cc"/>
+<text xml:space="preserve" x="291.0" y="268.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="middle">rank 4</text>
+<text xml:space="preserve" x="291.0" y="284.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#161f34" text-anchor="middle">grade 1</text>
+<text xml:space="preserve" x="305.0" y="226.8" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#0066cc" text-anchor="middle">0.431</text>
+<rect x="338" y="250.0" width="26" height="0.0" fill="#0066cc" opacity="0.25"/>
+<rect x="366" y="250.0" width="26" height="0.0" fill="#0066cc"/>
+<text xml:space="preserve" x="365.0" y="268.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="middle">rank 5</text>
+<text xml:space="preserve" x="365.0" y="284.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#161f34" text-anchor="middle">grade 0</text>
+<text xml:space="preserve" x="430.0" y="68.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#161f34" text-anchor="start">ideal ranking:  IDCG@5 = 4.762</text>
+<line x1="430" y1="250" x2="800" y2="250" stroke="#161f34"/>
+<rect x="448" y="130.0" width="26" height="120.0" fill="#0066cc" opacity="0.25"/>
+<rect x="476" y="130.0" width="26" height="120.0" fill="#0066cc"/>
+<text xml:space="preserve" x="475.0" y="268.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="middle">rank 1</text>
+<text xml:space="preserve" x="475.0" y="284.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#161f34" text-anchor="middle">grade 3</text>
+<text xml:space="preserve" x="489.0" y="124.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#0066cc" text-anchor="middle">3.000</text>
+<rect x="522" y="170.0" width="26" height="80.0" fill="#0066cc" opacity="0.25"/>
+<rect x="550" y="199.5" width="26" height="50.5" fill="#0066cc"/>
+<text xml:space="preserve" x="549.0" y="268.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="middle">rank 2</text>
+<text xml:space="preserve" x="549.0" y="284.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#161f34" text-anchor="middle">grade 2</text>
+<text xml:space="preserve" x="563.0" y="193.5" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#0066cc" text-anchor="middle">1.262</text>
+<rect x="596" y="210.0" width="26" height="40.0" fill="#0066cc" opacity="0.25"/>
+<rect x="624" y="230.0" width="26" height="20.0" fill="#0066cc"/>
+<text xml:space="preserve" x="623.0" y="268.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="middle">rank 3</text>
+<text xml:space="preserve" x="623.0" y="284.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#161f34" text-anchor="middle">grade 1</text>
+<text xml:space="preserve" x="637.0" y="224.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#0066cc" text-anchor="middle">0.500</text>
+<rect x="670" y="250.0" width="26" height="0.0" fill="#0066cc" opacity="0.25"/>
+<rect x="698" y="250.0" width="26" height="0.0" fill="#0066cc"/>
+<text xml:space="preserve" x="697.0" y="268.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="middle">rank 4</text>
+<text xml:space="preserve" x="697.0" y="284.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#161f34" text-anchor="middle">grade 0</text>
+<rect x="744" y="250.0" width="26" height="0.0" fill="#0066cc" opacity="0.25"/>
+<rect x="772" y="250.0" width="26" height="0.0" fill="#0066cc"/>
+<text xml:space="preserve" x="771.0" y="268.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="middle">rank 5</text>
+<text xml:space="preserve" x="771.0" y="284.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#161f34" text-anchor="middle">grade 0</text>
+<text xml:space="preserve" x="24.0" y="332.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4f5d73" text-anchor="start">Light bar = gain (the grade), dark bar = discounted gain.   NDCG@5 = 4.693 / 4.762 = 0.985</text>
+</svg>
