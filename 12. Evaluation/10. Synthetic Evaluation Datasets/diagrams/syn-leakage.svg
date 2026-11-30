@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 360" width="820" height="360" role="img" aria-labelledby="syn-leakage-title syn-leakage-desc">
+<title id="syn-leakage-title">Literal vs paraphrased synthetic questions</title>
+<desc id="syn-leakage-desc">Real run: literal questions share 71% of their words with the source and BM25 finds every source first; paraphrases share 9% and BM25 Hit@1 drops to 0.42.</desc>
+<rect width="820" height="360" fill="#ffffff"/>
+<rect x="0.5" y="0.5" width="819" height="359" rx="8" fill="none" stroke="#cecfcf"/>
+<text xml:space="preserve" x="24.0" y="32.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#161f34" text-anchor="start">Lexical leakage: literal questions make BM25 look perfect</text>
+<line x1="90" y1="270.0" x2="780" y2="270.0" stroke="#cecfcf" stroke-width="0.8"/>
+<text xml:space="preserve" x="82.0" y="274.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="end">0.0</text>
+<line x1="90" y1="170.0" x2="780" y2="170.0" stroke="#cecfcf" stroke-width="0.8"/>
+<text xml:space="preserve" x="82.0" y="174.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="end">0.5</text>
+<line x1="90" y1="70.0" x2="780" y2="70.0" stroke="#cecfcf" stroke-width="0.8"/>
+<text xml:space="preserve" x="82.0" y="74.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="end">1.0</text>
+<rect x="130" y="128.0" width="60" height="142.0" fill="#b8915a"/>
+<text xml:space="preserve" x="160.0" y="122.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#b8915a" text-anchor="middle">0.71</text>
+<rect x="200" y="252.0" width="60" height="18.0" fill="#0066cc"/>
+<text xml:space="preserve" x="230.0" y="246.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#0066cc" text-anchor="middle">0.09</text>
+<text xml:space="preserve" x="195.0" y="292.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#161f34" text-anchor="middle">word overlap with source</text>
+<rect x="360" y="70.0" width="60" height="200.0" fill="#b8915a"/>
+<text xml:space="preserve" x="390.0" y="64.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#b8915a" text-anchor="middle">1.00</text>
+<rect x="430" y="186.0" width="60" height="84.0" fill="#0066cc"/>
+<text xml:space="preserve" x="460.0" y="180.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#0066cc" text-anchor="middle">0.42</text>
+<text xml:space="preserve" x="425.0" y="292.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#161f34" text-anchor="middle">BM25 Hit@1</text>
+<rect x="590" y="70.0" width="60" height="200.0" fill="#b8915a"/>
+<text xml:space="preserve" x="620.0" y="64.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#b8915a" text-anchor="middle">1.00</text>
+<rect x="660" y="86.0" width="60" height="184.0" fill="#0066cc"/>
+<text xml:space="preserve" x="690.0" y="80.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#0066cc" text-anchor="middle">0.92</text>
+<text xml:space="preserve" x="655.0" y="292.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#161f34" text-anchor="middle">dense Hit@1</text>
+<line x1="24" y1="330" x2="50" y2="330" stroke="#b8915a" stroke-width="2.4"/>
+<text xml:space="preserve" x="58.0" y="334.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4f5d73" text-anchor="start">literal (generator copies the wording)</text>
+<line x1="359.6" y1="330" x2="385.6" y2="330" stroke="#0066cc" stroke-width="2.4"/>
+<text xml:space="preserve" x="393.6" y="334.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4f5d73" text-anchor="start">paraphrase (user's own words)</text>
+</svg>

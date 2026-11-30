@@ -2,7 +2,7 @@
 
 # 12 · Evaluation
 
-<img src="https://img.shields.io/badge/Chapters-11-6366F1?style=for-the-badge" alt="chapters"/> <img src="https://img.shields.io/badge/Notes%20done-9-10B981?style=for-the-badge" alt="done"/>
+<img src="https://img.shields.io/badge/Chapters-11-6366F1?style=for-the-badge" alt="chapters"/> <img src="https://img.shields.io/badge/Notes%20done-10-10B981?style=for-the-badge" alt="done"/>
 
 **Measuring retrieval and generation, and finding where a wrong answer came from.**
 
@@ -50,7 +50,7 @@ flowchart TB
 <tr><td align="center">07</td><td><a href="07.%20Compare%20Retrieval%20Strategies/notes/07.%20Compare%20Retrieval%20Strategies.md"><b>Compare Retrieval Strategies</b></a></td><td>BM25 vs dense vs weighted vs RRF vs reranker on Recall, MRR, NDCG, latency, cost</td><td align="center">Medium</td><td align="center"><a href="07.%20Compare%20Retrieval%20Strategies/notes/07.%20Compare%20Retrieval%20Strategies.md">Read</a></td><td align="center">-</td><td align="center">Done</td></tr>
 <tr><td align="center">08</td><td><a href="08.%20Generation%20Metrics/notes/08.%20Generation%20Metrics.md"><b>Generation Metrics</b></a></td><td>Faithfulness, groundedness, hallucination rate</td><td align="center">Medium</td><td align="center"><a href="08.%20Generation%20Metrics/notes/08.%20Generation%20Metrics.md">Read</a></td><td align="center">-</td><td align="center">Done</td></tr>
 <tr><td align="center">09</td><td><a href="09.%20RAG%20Evaluation%20Frameworks/notes/09.%20RAG%20Evaluation%20Frameworks.md"><b>RAG Evaluation Frameworks</b></a></td><td>RAGAS, DeepEval, TruLens, LLM-as-a-judge</td><td align="center">Medium</td><td align="center"><a href="09.%20RAG%20Evaluation%20Frameworks/notes/09.%20RAG%20Evaluation%20Frameworks.md">Read</a></td><td align="center">-</td><td align="center">Done</td></tr>
-<tr><td align="center">10</td><td><b>Synthetic Evaluation Datasets</b></td><td>Generating ground truth, hard negatives, evaluation-set design</td><td align="center">Medium</td><td align="center">-</td><td align="center">-</td><td align="center">Planned</td></tr>
+<tr><td align="center">10</td><td><a href="10.%20Synthetic%20Evaluation%20Datasets/notes/10.%20Synthetic%20Evaluation%20Datasets.md"><b>Synthetic Evaluation Datasets</b></a></td><td>Generating ground truth, hard negatives, evaluation-set design</td><td align="center">Medium</td><td align="center"><a href="10.%20Synthetic%20Evaluation%20Datasets/notes/10.%20Synthetic%20Evaluation%20Datasets.md">Read</a></td><td align="center">-</td><td align="center">Done</td></tr>
 <tr><td align="center">11</td><td><b>Failure Analysis and Retrieval Debugging</b></td><td>Attributing a wrong answer to ingestion, retrieval or generation; retrieval debugging; Failure modes, diagnostic logging per stage, debugging retrieval</td><td align="center">High</td><td align="center">-</td><td align="center">-</td><td align="center">Planned</td></tr>
 </tbody>
 </table>

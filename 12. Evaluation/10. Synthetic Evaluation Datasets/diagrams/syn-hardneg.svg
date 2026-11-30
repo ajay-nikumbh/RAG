@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 384" width="820" height="384" role="img" aria-labelledby="syn-hardneg-title syn-hardneg-desc">
+<title id="syn-hardneg-title">Positive and mined negative cosine per golden question</title>
+<desc id="syn-hardneg-desc">Real all-MiniLM-L6-v2 cosine of each question with its relevant chunk and with the best-ranked wrong chunk.</desc>
+<rect width="820" height="384" fill="#ffffff"/>
+<rect x="0.5" y="0.5" width="819" height="383" rx="8" fill="none" stroke="#cecfcf"/>
+<text xml:space="preserve" x="24.0" y="32.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#161f34" text-anchor="start">Mined negatives: how close is the best wrong chunk?</text>
+<text xml:space="preserve" x="24.0" y="84.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#b8915a" text-anchor="start">Q01  (hard)</text>
+<rect x="180" y="68" width="364.1" height="14" fill="#7c8f6f"/>
+<rect x="180" y="84" width="334.7" height="14" fill="#b8915a"/>
+<text xml:space="preserve" x="550.1" y="80.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#7c8f6f" text-anchor="start">0.867</text>
+<text xml:space="preserve" x="520.7" y="96.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#b8915a" text-anchor="start">0.797  C02</text>
+<text xml:space="preserve" x="24.0" y="128.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#b8915a" text-anchor="start">Q02  (hard)</text>
+<rect x="180" y="112" width="332.2" height="14" fill="#7c8f6f"/>
+<rect x="180" y="128" width="298.2" height="14" fill="#b8915a"/>
+<text xml:space="preserve" x="518.2" y="124.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#7c8f6f" text-anchor="start">0.791</text>
+<text xml:space="preserve" x="484.2" y="140.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#b8915a" text-anchor="start">0.710  C04</text>
+<text xml:space="preserve" x="24.0" y="172.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#b8915a" text-anchor="start">Q03  (hard)</text>
+<rect x="180" y="156" width="292.3" height="14" fill="#7c8f6f"/>
+<rect x="180" y="172" width="274.7" height="14" fill="#b8915a"/>
+<text xml:space="preserve" x="478.3" y="168.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#7c8f6f" text-anchor="start">0.696</text>
+<text xml:space="preserve" x="460.7" y="184.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#b8915a" text-anchor="start">0.654  C01</text>
+<text xml:space="preserve" x="24.0" y="216.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#4f5d73" text-anchor="start">Q04  (easy)</text>
+<rect x="180" y="200" width="325.1" height="14" fill="#7c8f6f"/>
+<rect x="180" y="216" width="103.3" height="14" fill="#b8915a"/>
+<text xml:space="preserve" x="511.1" y="212.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#7c8f6f" text-anchor="start">0.774</text>
+<text xml:space="preserve" x="289.3" y="228.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#b8915a" text-anchor="start">0.246  C08</text>
+<text xml:space="preserve" x="24.0" y="260.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#4f5d73" text-anchor="start">Q05  (easy)</text>
+<rect x="180" y="244" width="223.9" height="14" fill="#7c8f6f"/>
+<rect x="180" y="260" width="122.2" height="14" fill="#b8915a"/>
+<text xml:space="preserve" x="409.9" y="256.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#7c8f6f" text-anchor="start">0.533</text>
+<text xml:space="preserve" x="308.2" y="272.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#b8915a" text-anchor="start">0.291  C04</text>
+<text xml:space="preserve" x="24.0" y="304.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#4f5d73" text-anchor="start">Q06  (easy)</text>
+<rect x="180" y="288" width="187.7" height="14" fill="#7c8f6f"/>
+<rect x="180" y="304" width="44.5" height="14" fill="#b8915a"/>
+<text xml:space="preserve" x="373.7" y="300.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#7c8f6f" text-anchor="start">0.447</text>
+<text xml:space="preserve" x="230.5" y="316.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#b8915a" text-anchor="start">0.106  C03</text>
+<line x1="24" y1="354" x2="50" y2="354" stroke="#7c8f6f" stroke-width="2.4"/>
+<text xml:space="preserve" x="58.0" y="358.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4f5d73" text-anchor="start">relevant chunk</text>
+<line x1="186.8" y1="354" x2="212.8" y2="354" stroke="#b8915a" stroke-width="2.4"/>
+<text xml:space="preserve" x="220.8" y="358.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4f5d73" text-anchor="start">best-ranked wrong chunk</text>
+</svg>
