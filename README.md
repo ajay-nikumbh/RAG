@@ -387,11 +387,11 @@ jupyter lab
 ```
 
 <table width="100%">
-<thead><tr><th width="8%">Sr No</th><th width="22%">Purpose</th><th width="25%">Default model</th><th width="45%">Why this one</th></tr></thead>
+<thead><tr><th width="8%">Sr No</th><th width="18%">Purpose</th><th width="22%">Default model</th><th width="30%">Why this one</th><th width="22%">Where it is used</th></tr></thead>
 <tbody>
-<tr><td align="center">01</td><td>Embeddings (API)</td><td><code>text-embedding-3-small</code></td><td>1536 dimensions, cheap enough to embed everything</td></tr>
-<tr><td align="center">02</td><td>Generation</td><td><code>gpt-4o-mini</code></td><td>Fast and cheap; strong enough to expose RAG failure modes clearly</td></tr>
-<tr><td align="center">03</td><td>Embeddings (local)</td><td><code>all-MiniLM-L6-v2</code></td><td>384 dimensions, runs on a laptop CPU</td></tr>
+<tr><td align="center">01</td><td>Embeddings (API)</td><td><code>text-embedding-3-small</code></td><td>1536 dimensions, cheap enough to embed everything</td><td>notebooks that call the embeddings API</td></tr>
+<tr><td align="center">02</td><td>Generation</td><td><code>gpt-4o-mini</code></td><td>Fast and cheap; strong enough to expose RAG failure modes clearly</td><td>answer generation in the notebooks</td></tr>
+<tr><td align="center">03</td><td>Embeddings (local)</td><td><code>all-MiniLM-L6-v2</code></td><td>384 dimensions, runs on a laptop CPU</td><td>local examples and figures in the notes</td></tr>
 </tbody>
 </table>
 

@@ -13,13 +13,13 @@
 ## Chapter files
 
 <table width="100%">
-<thead><tr><th width="8%">Sr No</th><th width="20%">Resource</th><th width="54%">Description</th><th width="18%">Link</th></tr></thead>
+<thead><tr><th width="8%">Sr No</th><th width="14%">Resource</th><th width="30%">Description</th><th width="30%">Use it to</th><th width="8%">Link</th><th width="10%">Status</th></tr></thead>
 <tbody>
-<tr><td align="center">01</td><td><b>Notes</b></td><td>Markdown notes with diagrams and clean code</td><td align="center">Not yet</td></tr>
-<tr><td align="center">02</td><td><b>Notebook</b></td><td>Runnable notebook with code and outputs</td><td align="center"><a href="notebooks/08.%20Cleaning%20and%20Normalization.ipynb">Open</a></td></tr>
-<tr><td align="center">03</td><td><b>Diagrams</b></td><td>Figures used by the notes and notebook</td><td align="center"><a href="diagrams">Open</a></td></tr>
-<tr><td align="center">04</td><td><b>Datasets</b></td><td>Data used by this chapter</td><td align="center"><a href="datasets">Open</a></td></tr>
-<tr><td align="center">05</td><td><b>Exercises</b></td><td>Practice tasks</td><td align="center"><a href="exercises">Open</a></td></tr>
+<tr><td align="center">01</td><td><b>Notes</b></td><td>Markdown notes with diagrams and clean code</td><td>read first: theory, worked examples, real outputs and interview questions</td><td align="center">Not yet</td><td align="center">Planned</td></tr>
+<tr><td align="center">02</td><td><b>Notebook</b></td><td>Runnable notebook with code and outputs</td><td>run the code yourself and change the examples</td><td align="center"><a href="notebooks/08.%20Cleaning%20and%20Normalization.ipynb">Open</a></td><td align="center">Ready</td></tr>
+<tr><td align="center">03</td><td><b>Diagrams</b></td><td>Figures used by the notes and notebook</td><td>open a figure on its own or reuse it in your own notes</td><td align="center"><a href="diagrams">Open</a></td><td align="center">Ready</td></tr>
+<tr><td align="center">04</td><td><b>Datasets</b></td><td>Data used by this chapter</td><td>inputs for the notebook and the practice tasks</td><td align="center"><a href="datasets">Open</a></td><td align="center">Ready</td></tr>
+<tr><td align="center">05</td><td><b>Exercises</b></td><td>Practice tasks</td><td>test yourself after reading the notes</td><td align="center"><a href="exercises">Open</a></td><td align="center">Ready</td></tr>
 </tbody>
 </table>
 
