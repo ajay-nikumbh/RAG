@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 400" width="820" height="400" role="img" aria-labelledby="fail-survival-title fail-survival-desc">
+<title id="fail-survival-title">How many questions keep their evidence at each stage</title>
+<desc id="fail-survival-desc">Real traced run on 9 answerable golden questions: the line drops at the stage where each version loses the evidence.</desc>
+<rect width="820" height="400" fill="#ffffff"/>
+<rect x="0.5" y="0.5" width="819" height="399" rx="8" fill="none" stroke="#cecfcf"/>
+<text xml:space="preserve" x="24.0" y="32.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#161f34" text-anchor="start">Where does the evidence stop flowing?</text>
+<line x1="80" y1="300.0" x2="740" y2="300.0" stroke="#cecfcf" stroke-width="0.8"/>
+<text xml:space="preserve" x="72.0" y="304.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="end">0</text>
+<line x1="80" y1="223.3" x2="740" y2="223.3" stroke="#cecfcf" stroke-width="0.8"/>
+<text xml:space="preserve" x="72.0" y="227.3" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="end">3</text>
+<line x1="80" y1="146.7" x2="740" y2="146.7" stroke="#cecfcf" stroke-width="0.8"/>
+<text xml:space="preserve" x="72.0" y="150.7" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="end">6</text>
+<line x1="80" y1="70.0" x2="740" y2="70.0" stroke="#cecfcf" stroke-width="0.8"/>
+<text xml:space="preserve" x="72.0" y="74.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="end">9</text>
+<text xml:space="preserve" x="80.0" y="320.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="middle">in corpus</text>
+<text xml:space="preserve" x="212.0" y="320.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="middle">after filter</text>
+<text xml:space="preserve" x="344.0" y="320.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="middle">retrieved (Top-10)</text>
+<text xml:space="preserve" x="476.0" y="320.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="middle">final set (Top-3)</text>
+<text xml:space="preserve" x="608.0" y="320.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="middle">in LLM context</text>
+<text xml:space="preserve" x="740.0" y="320.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="middle">answer correct</text>
+<polyline points="80.0,65.5 212.0,65.5 344.0,65.5 476.0,65.5 608.0,65.5 740.0,91.1" fill="none" stroke="#7c8f6f" stroke-width="2.6"/>
+<circle cx="80.0" cy="65.5" r="4" fill="#7c8f6f"/>
+<circle cx="212.0" cy="65.5" r="4" fill="#7c8f6f"/>
+<circle cx="344.0" cy="65.5" r="4" fill="#7c8f6f"/>
+<circle cx="476.0" cy="65.5" r="4" fill="#7c8f6f"/>
+<circle cx="608.0" cy="65.5" r="4" fill="#7c8f6f"/>
+<circle cx="740.0" cy="91.1" r="4" fill="#7c8f6f"/>
+<polyline points="80.0,68.5 212.0,68.5 344.0,68.5 476.0,145.2 608.0,145.2 740.0,145.2" fill="none" stroke="#b8915a" stroke-width="2.6"/>
+<circle cx="80.0" cy="68.5" r="4" fill="#b8915a"/>
+<circle cx="212.0" cy="68.5" r="4" fill="#b8915a"/>
+<circle cx="344.0" cy="68.5" r="4" fill="#b8915a"/>
+<circle cx="476.0" cy="145.2" r="4" fill="#b8915a"/>
+<circle cx="608.0" cy="145.2" r="4" fill="#b8915a"/>
+<circle cx="740.0" cy="145.2" r="4" fill="#b8915a"/>
+<polyline points="80.0,71.5 212.0,199.3 344.0,199.3 476.0,199.3 608.0,199.3 740.0,224.8" fill="none" stroke="#735a6c" stroke-width="2.6"/>
+<circle cx="80.0" cy="71.5" r="4" fill="#735a6c"/>
+<circle cx="212.0" cy="199.3" r="4" fill="#735a6c"/>
+<circle cx="344.0" cy="199.3" r="4" fill="#735a6c"/>
+<circle cx="476.0" cy="199.3" r="4" fill="#735a6c"/>
+<circle cx="608.0" cy="199.3" r="4" fill="#735a6c"/>
+<circle cx="740.0" cy="224.8" r="4" fill="#735a6c"/>
+<polyline points="80.0,74.5 212.0,74.5 344.0,74.5 476.0,74.5 608.0,304.5 740.0,304.5" fill="none" stroke="#0066cc" stroke-width="2.6"/>
+<circle cx="80.0" cy="74.5" r="4" fill="#0066cc"/>
+<circle cx="212.0" cy="74.5" r="4" fill="#0066cc"/>
+<circle cx="344.0" cy="74.5" r="4" fill="#0066cc"/>
+<circle cx="476.0" cy="74.5" r="4" fill="#0066cc"/>
+<circle cx="608.0" cy="304.5" r="4" fill="#0066cc"/>
+<circle cx="740.0" cy="304.5" r="4" fill="#0066cc"/>
+<line x1="24" y1="380" x2="50" y2="380" stroke="#7c8f6f" stroke-width="2.4"/>
+<text xml:space="preserve" x="58.0" y="384.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4f5d73" text-anchor="start">baseline</text>
+<line x1="143.6" y1="380" x2="169.6" y2="380" stroke="#b8915a" stroke-width="2.4"/>
+<text xml:space="preserve" x="177.6" y="384.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4f5d73" text-anchor="start">bm25</text>
+<line x1="234.39999999999998" y1="380" x2="260.4" y2="380" stroke="#735a6c" stroke-width="2.4"/>
+<text xml:space="preserve" x="268.4" y="384.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4f5d73" text-anchor="start">filter bug</text>
+<line x1="368.4" y1="380" x2="394.4" y2="380" stroke="#0066cc" stroke-width="2.4"/>
+<text xml:space="preserve" x="402.4" y="384.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4f5d73" text-anchor="start">context bug</text>
+<text xml:space="preserve" x="24.0" y="360.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4f5d73" text-anchor="start">Read each line left to right: the first drop is the earliest failing stage, the root cause (section 53).</text>
+</svg>
