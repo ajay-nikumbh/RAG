@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 380" width="820" height="380" role="img" aria-labelledby="map-ap-steps-title map-ap-steps-desc">
+<title id="map-ap-steps-title">Average precision step by step</title>
+<desc id="map-ap-steps-desc">Ranking D1 D8 D3 D7 D5 with R = {D1, D3, D5}: P@1 = 1, P@3 = 0.667, P@5 = 0.6, AP = 2.267 / 3 = 0.756.</desc>
+<rect width="820" height="380" fill="#ffffff"/>
+<rect x="0.5" y="0.5" width="819" height="379" rx="8" fill="none" stroke="#cecfcf"/>
+<text xml:space="preserve" x="24.0" y="32.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#161f34" text-anchor="start">AP: precision at every relevant rank, then the average</text>
+<rect x="110" y="64" width="114" height="34" rx="5" fill="#0066cc" stroke="#0066cc"/>
+<text xml:space="preserve" x="167.0" y="86.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">D1</text>
+<rect x="230" y="64" width="114" height="34" rx="5" fill="#f3f3f4" stroke="#cecfcf"/>
+<text xml:space="preserve" x="287.0" y="86.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#4f5d73" text-anchor="middle">D8</text>
+<rect x="350" y="64" width="114" height="34" rx="5" fill="#0066cc" stroke="#0066cc"/>
+<text xml:space="preserve" x="407.0" y="86.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">D3</text>
+<rect x="470" y="64" width="114" height="34" rx="5" fill="#f3f3f4" stroke="#cecfcf"/>
+<text xml:space="preserve" x="527.0" y="86.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#4f5d73" text-anchor="middle">D7</text>
+<rect x="590" y="64" width="114" height="34" rx="5" fill="#0066cc" stroke="#0066cc"/>
+<text xml:space="preserve" x="647.0" y="86.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">D5</text>
+<text xml:space="preserve" x="167.0" y="116.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="middle">rank 1</text>
+<text xml:space="preserve" x="287.0" y="116.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="middle">rank 2</text>
+<text xml:space="preserve" x="407.0" y="116.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="middle">rank 3</text>
+<text xml:space="preserve" x="527.0" y="116.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="middle">rank 4</text>
+<text xml:space="preserve" x="647.0" y="116.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="middle">rank 5</text>
+<rect x="143" y="150.0" width="48" height="140.0" fill="#0066cc" opacity="0.85"/>
+<text xml:space="preserve" x="167.0" y="142.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#0066cc" text-anchor="middle">P@1 = 1/1</text>
+<text xml:space="preserve" x="287.0" y="280.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="middle">not counted</text>
+<rect x="383" y="196.7" width="48" height="93.3" fill="#0066cc" opacity="0.85"/>
+<text xml:space="preserve" x="407.0" y="188.7" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#0066cc" text-anchor="middle">P@3 = 2/3</text>
+<text xml:space="preserve" x="527.0" y="280.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="middle">not counted</text>
+<rect x="623" y="206.0" width="48" height="84.0" fill="#0066cc" opacity="0.85"/>
+<text xml:space="preserve" x="647.0" y="198.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#0066cc" text-anchor="middle">P@5 = 3/5</text>
+<line x1="90" y1="290" x2="730" y2="290" stroke="#161f34"/>
+<text xml:space="preserve" x="24.0" y="330.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#161f34" text-anchor="start">AP = (1 + 0.667 + 0.6) / 3 = 2.267 / 3 = 0.756</text>
+<text xml:space="preserve" x="24.0" y="358.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4f5d73" text-anchor="start">Irrelevant ranks add nothing themselves, but they lower the precision of every relevant rank after them.</text>
+</svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 430" width="820" height="430" role="img" aria-labelledby="map-golden-title map-golden-desc">
+<title id="map-golden-title">RR and AP for multi-evidence questions</title>
+<desc id="map-golden-desc">Real run on 4 multi-evidence questions over the 12-chunk handbook: RR only sees the first relevant chunk, AP sees all of them.</desc>
+<rect width="820" height="430" fill="#ffffff"/>
+<rect x="0.5" y="0.5" width="819" height="429" rx="8" fill="none" stroke="#cecfcf"/>
+<text xml:space="preserve" x="24.0" y="32.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#161f34" text-anchor="start">Multi-evidence questions: RR vs AP</text>
+<line x1="250.0" y1="62" x2="250.0" y2="350" stroke="#cecfcf" stroke-width="0.8"/>
+<text xml:space="preserve" x="250.0" y="56.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="middle">0.0</text>
+<line x1="470.0" y1="62" x2="470.0" y2="350" stroke="#cecfcf" stroke-width="0.8"/>
+<text xml:space="preserve" x="470.0" y="56.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="middle">0.5</text>
+<line x1="690.0" y1="62" x2="690.0" y2="350" stroke="#cecfcf" stroke-width="0.8"/>
+<text xml:space="preserve" x="690.0" y="56.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="middle">1.0</text>
+<text xml:space="preserve" x="24.0" y="84.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#161f34" text-anchor="start">M1  (3 relevant)</text>
+<rect x="250" y="70" width="440.0" height="8" fill="#0066cc" opacity="0.35"/>
+<rect x="250" y="78" width="440.0" height="8" fill="#0066cc"/>
+<text xml:space="preserve" x="700.0" y="83.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#0066cc" text-anchor="start">RR 1.00  AP 1.00</text>
+<rect x="250" y="90" width="220.0" height="8" fill="#b8915a" opacity="0.35"/>
+<rect x="250" y="98" width="234.5" height="8" fill="#b8915a"/>
+<text xml:space="preserve" x="700.0" y="103.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#b8915a" text-anchor="start">RR 0.50  AP 0.53</text>
+<rect x="250" y="110" width="440.0" height="8" fill="#7c8f6f" opacity="0.35"/>
+<rect x="250" y="118" width="440.0" height="8" fill="#7c8f6f"/>
+<text xml:space="preserve" x="700.0" y="123.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#7c8f6f" text-anchor="start">RR 1.00  AP 1.00</text>
+<text xml:space="preserve" x="24.0" y="154.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#161f34" text-anchor="start">M2  (5 relevant)</text>
+<rect x="250" y="140" width="146.5" height="8" fill="#0066cc" opacity="0.35"/>
+<rect x="250" y="148" width="247.7" height="8" fill="#0066cc"/>
+<text xml:space="preserve" x="700.0" y="153.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#0066cc" text-anchor="start">RR 0.33  AP 0.56</text>
+<rect x="250" y="160" width="220.0" height="8" fill="#b8915a" opacity="0.35"/>
+<rect x="250" y="168" width="233.2" height="8" fill="#b8915a"/>
+<text xml:space="preserve" x="700.0" y="173.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#b8915a" text-anchor="start">RR 0.50  AP 0.53</text>
+<rect x="250" y="180" width="146.5" height="8" fill="#7c8f6f" opacity="0.35"/>
+<rect x="250" y="188" width="247.7" height="8" fill="#7c8f6f"/>
+<text xml:space="preserve" x="700.0" y="193.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#7c8f6f" text-anchor="start">RR 0.33  AP 0.56</text>
+<text xml:space="preserve" x="24.0" y="224.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#161f34" text-anchor="start">M3  (2 relevant)</text>
+<rect x="250" y="210" width="440.0" height="8" fill="#0066cc" opacity="0.35"/>
+<rect x="250" y="218" width="366.5" height="8" fill="#0066cc"/>
+<text xml:space="preserve" x="700.0" y="223.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#0066cc" text-anchor="start">RR 1.00  AP 0.83</text>
+<rect x="250" y="230" width="44.0" height="8" fill="#b8915a" opacity="0.35"/>
+<rect x="250" y="238" width="62.0" height="8" fill="#b8915a"/>
+<text xml:space="preserve" x="700.0" y="243.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#b8915a" text-anchor="start">RR 0.10  AP 0.14</text>
+<rect x="250" y="250" width="440.0" height="8" fill="#7c8f6f" opacity="0.35"/>
+<rect x="250" y="258" width="220.0" height="8" fill="#7c8f6f"/>
+<text xml:space="preserve" x="700.0" y="263.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#7c8f6f" text-anchor="start">RR 1.00  AP 0.50</text>
+<text xml:space="preserve" x="24.0" y="294.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#161f34" text-anchor="start">Q03  (2 relevant)</text>
+<rect x="250" y="280" width="440.0" height="8" fill="#0066cc" opacity="0.35"/>
+<rect x="250" y="288" width="440.0" height="8" fill="#0066cc"/>
+<text xml:space="preserve" x="700.0" y="293.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#0066cc" text-anchor="start">RR 1.00  AP 1.00</text>
+<rect x="250" y="300" width="440.0" height="8" fill="#b8915a" opacity="0.35"/>
+<rect x="250" y="308" width="440.0" height="8" fill="#b8915a"/>
+<text xml:space="preserve" x="700.0" y="313.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#b8915a" text-anchor="start">RR 1.00  AP 1.00</text>
+<rect x="250" y="320" width="440.0" height="8" fill="#7c8f6f" opacity="0.35"/>
+<rect x="250" y="328" width="440.0" height="8" fill="#7c8f6f"/>
+<text xml:space="preserve" x="700.0" y="333.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#7c8f6f" text-anchor="start">RR 1.00  AP 1.00</text>
+<line x1="24" y1="372" x2="50" y2="372" stroke="#0066cc" stroke-width="2.4"/>
+<text xml:space="preserve" x="58.0" y="376.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4f5d73" text-anchor="start">dense</text>
+<line x1="122.0" y1="372" x2="148.0" y2="372" stroke="#b8915a" stroke-width="2.4"/>
+<text xml:space="preserve" x="156.0" y="376.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4f5d73" text-anchor="start">bm25</text>
+<line x1="212.8" y1="372" x2="238.8" y2="372" stroke="#7c8f6f" stroke-width="2.4"/>
+<text xml:space="preserve" x="246.8" y="376.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4f5d73" text-anchor="start">bm25 + rerank</text>
+<text xml:space="preserve" x="24.0" y="408.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4f5d73" text-anchor="start">Light bar = reciprocal rank, dark bar = average precision for the same ranking.</text>
+</svg>
