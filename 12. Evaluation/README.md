@@ -2,7 +2,7 @@
 
 # 12 · Evaluation
 
-<img src="https://img.shields.io/badge/Chapters-11-6366F1?style=for-the-badge" alt="chapters"/> <img src="https://img.shields.io/badge/Notes%20done-2-10B981?style=for-the-badge" alt="done"/>
+<img src="https://img.shields.io/badge/Chapters-11-6366F1?style=for-the-badge" alt="chapters"/> <img src="https://img.shields.io/badge/Notes%20done-3-10B981?style=for-the-badge" alt="done"/>
 
 **Measuring retrieval and generation, and finding where a wrong answer came from.**
 
@@ -43,7 +43,7 @@ flowchart TB
 <tbody>
 <tr><td align="center">01</td><td><a href="01.%20RAG%20Evaluation%20Fundamentals/notes/01.%20RAG%20Evaluation%20Fundamentals.md"><b>RAG Evaluation Fundamentals</b></a></td><td>Why evaluating RAG is hard; offline vs online evaluation; retrieval evaluation basics; Relevance labels, offline evaluation, metric selection</td><td align="center">Medium</td><td align="center"><a href="01.%20RAG%20Evaluation%20Fundamentals/notes/01.%20RAG%20Evaluation%20Fundamentals.md">Read</a></td><td align="center">-</td><td align="center">Done</td></tr>
 <tr><td align="center">02</td><td><a href="02.%20Precision%20at%20K%20and%20Recall%20at%20K/notes/02.%20Precision%20at%20K%20and%20Recall%20at%20K.md"><b>Precision at K and Recall at K</b></a></td><td>Precision@K, Recall@K, worked examples; Precision@K, Recall@K, Hit rate, MRR, MAP, NDCG derived and computed by hand</td><td align="center">High</td><td align="center"><a href="02.%20Precision%20at%20K%20and%20Recall%20at%20K/notes/02.%20Precision%20at%20K%20and%20Recall%20at%20K.md">Read</a></td><td align="center">-</td><td align="center">Done</td></tr>
-<tr><td align="center">03</td><td><b>Hit Rate Success at K</b></td><td>Hit rate, Success@K, when a single hit is enough</td><td align="center">Medium</td><td align="center">-</td><td align="center">-</td><td align="center">Planned</td></tr>
+<tr><td align="center">03</td><td><a href="03.%20Hit%20Rate%20Success%20at%20K/notes/03.%20Hit%20Rate%20Success%20at%20K.md"><b>Hit Rate Success at K</b></a></td><td>Hit rate, Success@K, when a single hit is enough</td><td align="center">Medium</td><td align="center"><a href="03.%20Hit%20Rate%20Success%20at%20K/notes/03.%20Hit%20Rate%20Success%20at%20K.md">Read</a></td><td align="center">-</td><td align="center">Done</td></tr>
 <tr><td align="center">04</td><td><b>MRR Mean Reciprocal Rank</b></td><td>Reciprocal rank, MRR across queries</td><td align="center">High</td><td align="center">-</td><td align="center">-</td><td align="center">Planned</td></tr>
 <tr><td align="center">05</td><td><b>MAP Mean Average Precision</b></td><td>Average precision, MAP across queries</td><td align="center">Medium</td><td align="center">-</td><td align="center">-</td><td align="center">Planned</td></tr>
 <tr><td align="center">06</td><td><b>NDCG</b></td><td>Graded relevance, DCG, IDCG, NDCG@K</td><td align="center">High</td><td align="center">-</td><td align="center">-</td><td align="center">Planned</td></tr>
