@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 300" width="820" height="300" role="img" aria-labelledby="cmp-rrf-example-title cmp-rrf-example-desc">
+<title id="cmp-rrf-example-title">RRF scores for the section 25 example</title>
+<desc id="cmp-rrf-example-desc">BM25 D1 D2 D3 and dense D3 D1 D4 fused with k = 60: D1 0.03252, D3 0.03227, D2 0.01613, D4 0.01587.</desc>
+<rect width="820" height="300" fill="#ffffff"/>
+<rect x="0.5" y="0.5" width="819" height="299" rx="8" fill="none" stroke="#cecfcf"/>
+<text xml:space="preserve" x="24.0" y="32.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#161f34" text-anchor="start">RRF: documents high in both lists win</text>
+<text xml:space="preserve" x="60.0" y="92.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#161f34" text-anchor="end">D1</text>
+<rect x="76" y="70" width="248.7" height="32" rx="3" fill="#7c8f6f"/>
+<text xml:space="preserve" x="334.7" y="91.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#161f34" text-anchor="start">0.03252  =  1/61 + 1/62  (BM25 1, dense 2)</text>
+<text xml:space="preserve" x="60.0" y="138.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#161f34" text-anchor="end">D3</text>
+<rect x="76" y="116" width="246.7" height="32" rx="3" fill="#7c8f6f"/>
+<text xml:space="preserve" x="332.7" y="137.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#161f34" text-anchor="start">0.03227  =  1/63 + 1/61  (BM25 3, dense 1)</text>
+<text xml:space="preserve" x="60.0" y="184.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#161f34" text-anchor="end">D2</text>
+<rect x="76" y="162" width="123.3" height="32" rx="3" fill="#cecfcf"/>
+<text xml:space="preserve" x="209.3" y="183.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#161f34" text-anchor="start">0.01613  =  1/62  (BM25 2 only)</text>
+<text xml:space="preserve" x="60.0" y="230.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#161f34" text-anchor="end">D4</text>
+<rect x="76" y="208" width="121.4" height="32" rx="3" fill="#cecfcf"/>
+<text xml:space="preserve" x="207.4" y="229.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#161f34" text-anchor="start">0.01587  =  1/63  (dense 3 only)</text>
+<text xml:space="preserve" x="24.0" y="282.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4f5d73" text-anchor="start">No score normalization needed: only the ranks matter.</text>
+</svg>

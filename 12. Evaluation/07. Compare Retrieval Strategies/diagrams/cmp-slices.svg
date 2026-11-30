@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 340" width="820" height="340" role="img" aria-labelledby="cmp-slices-title cmp-slices-desc">
+<title id="cmp-slices-title">MRR@10 per query type and system</title>
+<desc id="cmp-slices-desc">Real run: each cell is the MRR@10 of one system on one query type; darker blue is better.</desc>
+<rect width="820" height="340" fill="#ffffff"/>
+<rect x="0.5" y="0.5" width="819" height="339" rx="8" fill="none" stroke="#cecfcf"/>
+<text xml:space="preserve" x="24.0" y="32.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#161f34" text-anchor="start">Slices: where each system wins and loses</text>
+<text xml:space="preserve" x="300.0" y="66.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#b8915a" text-anchor="middle">bm25</text>
+<text xml:space="preserve" x="440.0" y="66.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#0066cc" text-anchor="middle">dense</text>
+<text xml:space="preserve" x="580.0" y="66.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#40668d" text-anchor="middle">weighted 0.5</text>
+<text xml:space="preserve" x="720.0" y="66.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#7c8f6f" text-anchor="middle">rrf hybrid</text>
+<text xml:space="preserve" x="24.0" y="104.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#161f34" text-anchor="start">exact ID  (n = 8)</text>
+<rect x="234" y="78" width="132" height="38" rx="4" fill="#0066cc" opacity="0.93"/>
+<text xml:space="preserve" x="300.0" y="103.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">1.00 best</text>
+<rect x="374" y="78" width="132" height="38" rx="4" fill="#0066cc" opacity="0.77"/>
+<text xml:space="preserve" x="440.0" y="103.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#ffffff" text-anchor="middle">0.81</text>
+<rect x="514" y="78" width="132" height="38" rx="4" fill="#0066cc" opacity="0.93"/>
+<text xml:space="preserve" x="580.0" y="103.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">1.00 best</text>
+<rect x="654" y="78" width="132" height="38" rx="4" fill="#0066cc" opacity="0.93"/>
+<text xml:space="preserve" x="720.0" y="103.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">1.00 best</text>
+<text xml:space="preserve" x="24.0" y="148.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#161f34" text-anchor="start">factual  (n = 3)</text>
+<rect x="234" y="122" width="132" height="38" rx="4" fill="#0066cc" opacity="0.74"/>
+<text xml:space="preserve" x="300.0" y="147.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#ffffff" text-anchor="middle">0.78</text>
+<rect x="374" y="122" width="132" height="38" rx="4" fill="#0066cc" opacity="0.93"/>
+<text xml:space="preserve" x="440.0" y="147.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">1.00 best</text>
+<rect x="514" y="122" width="132" height="38" rx="4" fill="#0066cc" opacity="0.79"/>
+<text xml:space="preserve" x="580.0" y="147.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#ffffff" text-anchor="middle">0.83</text>
+<rect x="654" y="122" width="132" height="38" rx="4" fill="#0066cc" opacity="0.79"/>
+<text xml:space="preserve" x="720.0" y="147.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#ffffff" text-anchor="middle">0.83</text>
+<text xml:space="preserve" x="24.0" y="192.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#161f34" text-anchor="start">multi-hop  (n = 1)</text>
+<rect x="234" y="166" width="132" height="38" rx="4" fill="#0066cc" opacity="0.93"/>
+<text xml:space="preserve" x="300.0" y="191.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">1.00 best</text>
+<rect x="374" y="166" width="132" height="38" rx="4" fill="#0066cc" opacity="0.93"/>
+<text xml:space="preserve" x="440.0" y="191.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">1.00 best</text>
+<rect x="514" y="166" width="132" height="38" rx="4" fill="#0066cc" opacity="0.93"/>
+<text xml:space="preserve" x="580.0" y="191.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">1.00 best</text>
+<rect x="654" y="166" width="132" height="38" rx="4" fill="#0066cc" opacity="0.93"/>
+<text xml:space="preserve" x="720.0" y="191.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">1.00 best</text>
+<text xml:space="preserve" x="24.0" y="236.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#161f34" text-anchor="start">numerical  (n = 2)</text>
+<rect x="234" y="210" width="132" height="38" rx="4" fill="#0066cc" opacity="0.18"/>
+<text xml:space="preserve" x="300.0" y="235.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#161f34" text-anchor="middle">0.12</text>
+<rect x="374" y="210" width="132" height="38" rx="4" fill="#0066cc" opacity="0.93"/>
+<text xml:space="preserve" x="440.0" y="235.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">1.00 best</text>
+<rect x="514" y="210" width="132" height="38" rx="4" fill="#0066cc" opacity="0.72"/>
+<text xml:space="preserve" x="580.0" y="235.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#ffffff" text-anchor="middle">0.75</text>
+<rect x="654" y="210" width="132" height="38" rx="4" fill="#0066cc" opacity="0.57"/>
+<text xml:space="preserve" x="720.0" y="235.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#161f34" text-anchor="middle">0.58</text>
+<text xml:space="preserve" x="24.0" y="280.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#161f34" text-anchor="start">paraphrase  (n = 5)</text>
+<rect x="234" y="254" width="132" height="38" rx="4" fill="#0066cc" opacity="0.62"/>
+<text xml:space="preserve" x="300.0" y="279.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#ffffff" text-anchor="middle">0.63</text>
+<rect x="374" y="254" width="132" height="38" rx="4" fill="#0066cc" opacity="0.84"/>
+<text xml:space="preserve" x="440.0" y="279.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#ffffff" text-anchor="middle">0.90</text>
+<rect x="514" y="254" width="132" height="38" rx="4" fill="#0066cc" opacity="0.76"/>
+<text xml:space="preserve" x="580.0" y="279.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#ffffff" text-anchor="middle">0.80</text>
+<rect x="654" y="254" width="132" height="38" rx="4" fill="#0066cc" opacity="0.93"/>
+<text xml:space="preserve" x="720.0" y="279.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">1.00 best</text>
+<text xml:space="preserve" x="24.0" y="324.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4f5d73" text-anchor="start">RRF wins exact IDs and paraphrases but loses numerical questions to dense: the average hides this.</text>
+</svg>

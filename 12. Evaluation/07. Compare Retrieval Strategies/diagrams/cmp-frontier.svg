@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 380" width="820" height="380" role="img" aria-labelledby="cmp-frontier-title cmp-frontier-desc">
+<title id="cmp-frontier-title">Quality against latency for five systems</title>
+<desc id="cmp-frontier-desc">Illustration with the section 36 numbers: every point is on the frontier, but the last step adds 1,020 ms for +0.01 NDCG@10.</desc>
+<rect width="820" height="380" fill="#ffffff"/>
+<rect x="0.5" y="0.5" width="819" height="379" rx="8" fill="none" stroke="#cecfcf"/>
+<text xml:space="preserve" x="24.0" y="32.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#161f34" text-anchor="start">Quality-latency frontier (log latency axis)</text>
+<line x1="90.0" y1="60" x2="90.0" y2="300" stroke="#cecfcf" stroke-width="0.8"/>
+<text xml:space="preserve" x="90.0" y="318.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="middle">10 ms</text>
+<line x1="222.7" y1="60" x2="222.7" y2="300" stroke="#cecfcf" stroke-width="0.8"/>
+<text xml:space="preserve" x="222.7" y="318.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="middle">30 ms</text>
+<line x1="368.1" y1="60" x2="368.1" y2="300" stroke="#cecfcf" stroke-width="0.8"/>
+<text xml:space="preserve" x="368.1" y="318.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="middle">100 ms</text>
+<line x1="500.8" y1="60" x2="500.8" y2="300" stroke="#cecfcf" stroke-width="0.8"/>
+<text xml:space="preserve" x="500.8" y="318.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="middle">300 ms</text>
+<line x1="646.3" y1="60" x2="646.3" y2="300" stroke="#cecfcf" stroke-width="0.8"/>
+<text xml:space="preserve" x="646.3" y="318.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="middle">1000 ms</text>
+<text xml:space="preserve" x="82.0" y="304.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="end">0.70</text>
+<text xml:space="preserve" x="82.0" y="208.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="end">0.80</text>
+<text xml:space="preserve" x="82.0" y="112.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="end">0.90</text>
+<polyline points="173.7,261.6 222.7,223.2 306.4,165.6 439.1,98.4 668.3,88.8" fill="none" stroke="#0066cc" stroke-width="2" stroke-dasharray="6,4"/>
+<circle cx="173.7" cy="261.6" r="6" fill="#0066cc"/>
+<text xml:space="preserve" x="183.7" y="281.6" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#161f34" text-anchor="start">BM25 (0.74)</text>
+<circle cx="222.7" cy="223.2" r="6" fill="#0066cc"/>
+<text xml:space="preserve" x="232.7" y="243.2" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#161f34" text-anchor="start">Dense (0.78)</text>
+<circle cx="306.4" cy="165.6" r="6" fill="#0066cc"/>
+<text xml:space="preserve" x="316.4" y="185.6" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#161f34" text-anchor="start">Hybrid (0.84)</text>
+<circle cx="439.1" cy="98.4" r="6" fill="#0066cc"/>
+<text xml:space="preserve" x="449.1" y="118.4" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#161f34" text-anchor="start">Hybrid + Reranker (0.91)</text>
+<circle cx="668.3" cy="88.8" r="6" fill="#0066cc"/>
+<text xml:space="preserve" x="658.3" y="76.8" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#161f34" text-anchor="end">Huge LLM Reranker (0.92)</text>
+<text xml:space="preserve" x="410.0" y="336.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4f5d73" text-anchor="middle">P95 latency</text>
+<text xml:space="preserve" x="24.0" y="362.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4f5d73" text-anchor="start">Points further right must buy enough quality to justify the extra latency.</text>
+</svg>

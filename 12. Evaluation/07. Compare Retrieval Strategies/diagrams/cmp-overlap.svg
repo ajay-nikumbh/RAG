@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 390" width="820" height="390" role="img" aria-labelledby="cmp-overlap-title cmp-overlap-desc">
+<title id="cmp-overlap-title">Queries missed at rank 1 by BM25 and by dense</title>
+<desc id="cmp-overlap-desc">BM25 misses 6 queries, dense misses 4, and no query is missed by both; RRF misses 2.</desc>
+<rect width="820" height="390" fill="#ffffff"/>
+<rect x="0.5" y="0.5" width="819" height="389" rx="8" fill="none" stroke="#cecfcf"/>
+<text xml:space="preserve" x="24.0" y="32.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#161f34" text-anchor="start">Complementary errors: no query is missed by both</text>
+<circle cx="290" cy="205" r="120" fill="#b8915a" fill-opacity="0.15" stroke="#b8915a" stroke-width="2"/>
+<circle cx="500" cy="205" r="120" fill="#0066cc" fill-opacity="0.12" stroke="#0066cc" stroke-width="2"/>
+<text xml:space="preserve" x="230.0" y="72.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#b8915a" text-anchor="middle">BM25 misses (6)</text>
+<text xml:space="preserve" x="560.0" y="72.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#0066cc" text-anchor="middle">dense misses (4)</text>
+<text xml:space="preserve" x="220.0" y="155.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#161f34" text-anchor="middle">Q02</text>
+<text xml:space="preserve" x="220.0" y="177.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#161f34" text-anchor="middle">Q04</text>
+<text xml:space="preserve" x="220.0" y="199.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#161f34" text-anchor="middle">Q07</text>
+<text xml:space="preserve" x="220.0" y="221.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#161f34" text-anchor="middle">Q08</text>
+<text xml:space="preserve" x="220.0" y="243.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#161f34" text-anchor="middle">S2</text>
+<text xml:space="preserve" x="220.0" y="265.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#161f34" text-anchor="middle">S3</text>
+<text xml:space="preserve" x="570.0" y="175.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#161f34" text-anchor="middle">Q05</text>
+<text xml:space="preserve" x="570.0" y="197.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#161f34" text-anchor="middle">S1</text>
+<text xml:space="preserve" x="570.0" y="219.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#161f34" text-anchor="middle">X3</text>
+<text xml:space="preserve" x="570.0" y="241.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#161f34" text-anchor="middle">X5</text>
+<text xml:space="preserve" x="395.0" y="209.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#4f5d73" text-anchor="middle">none</text>
+<text xml:space="preserve" x="24.0" y="366.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4f5d73" text-anchor="start">RRF fuses both lists and misses only Q02, Q04 at rank 1.</text>
+</svg>

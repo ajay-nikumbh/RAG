@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 360" width="820" height="360" role="img" aria-labelledby="cmp-alpha-title cmp-alpha-desc">
+<title id="cmp-alpha-title">Weighted hybrid: Hit@1 and MRR@10 against alpha</title>
+<desc id="cmp-alpha-desc">Real run: alpha = 0 is pure BM25, alpha = 1 is pure dense; the best values sit between them.</desc>
+<rect width="820" height="360" fill="#ffffff"/>
+<rect x="0.5" y="0.5" width="819" height="359" rx="8" fill="none" stroke="#cecfcf"/>
+<text xml:space="preserve" x="24.0" y="32.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#161f34" text-anchor="start">Tuning alpha in alpha x dense + (1 - alpha) x BM25</text>
+<line x1="90" y1="280.0" x2="730" y2="280.0" stroke="#cecfcf" stroke-width="0.8"/>
+<text xml:space="preserve" x="82.0" y="284.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="end">0.50</text>
+<line x1="90" y1="170.0" x2="730" y2="170.0" stroke="#cecfcf" stroke-width="0.8"/>
+<text xml:space="preserve" x="82.0" y="174.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="end">0.75</text>
+<line x1="90" y1="60.0" x2="730" y2="60.0" stroke="#cecfcf" stroke-width="0.8"/>
+<text xml:space="preserve" x="82.0" y="64.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="end">1.00</text>
+<polyline points="90.0,199.0 218.0,175.7 346.0,152.8 474.0,129.5 602.0,129.5 730.0,152.8" fill="none" stroke="#b8915a" stroke-width="2.4"/>
+<circle cx="90.0" cy="199.0" r="4" fill="#b8915a"/>
+<text xml:space="preserve" x="90.0" y="190.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="400" fill="#b8915a" text-anchor="middle">0.684</text>
+<circle cx="218.0" cy="175.7" r="4" fill="#b8915a"/>
+<text xml:space="preserve" x="218.0" y="166.7" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="400" fill="#b8915a" text-anchor="middle">0.737</text>
+<circle cx="346.0" cy="152.8" r="4" fill="#b8915a"/>
+<text xml:space="preserve" x="346.0" y="143.8" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="400" fill="#b8915a" text-anchor="middle">0.789</text>
+<circle cx="474.0" cy="129.5" r="4" fill="#b8915a"/>
+<text xml:space="preserve" x="474.0" y="120.5" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="400" fill="#b8915a" text-anchor="middle">0.842</text>
+<circle cx="602.0" cy="129.5" r="4" fill="#b8915a"/>
+<text xml:space="preserve" x="602.0" y="120.5" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="400" fill="#b8915a" text-anchor="middle">0.842</text>
+<circle cx="730.0" cy="152.8" r="4" fill="#b8915a"/>
+<text xml:space="preserve" x="730.0" y="143.8" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="400" fill="#b8915a" text-anchor="middle">0.789</text>
+<polyline points="90.0,159.0 218.0,135.7 346.0,110.2 474.0,94.8 602.0,94.8 730.0,106.2" fill="none" stroke="#0066cc" stroke-width="2.4" stroke-dasharray="6,4"/>
+<circle cx="90.0" cy="159.0" r="4" fill="#0066cc"/>
+<text xml:space="preserve" x="90.0" y="150.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="400" fill="#0066cc" text-anchor="middle">0.775</text>
+<circle cx="218.0" cy="135.7" r="4" fill="#0066cc"/>
+<text xml:space="preserve" x="218.0" y="126.7" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="400" fill="#0066cc" text-anchor="middle">0.828</text>
+<circle cx="346.0" cy="110.2" r="4" fill="#0066cc"/>
+<text xml:space="preserve" x="346.0" y="101.2" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="400" fill="#0066cc" text-anchor="middle">0.886</text>
+<circle cx="474.0" cy="94.8" r="4" fill="#0066cc"/>
+<text xml:space="preserve" x="474.0" y="85.8" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="400" fill="#0066cc" text-anchor="middle">0.921</text>
+<circle cx="602.0" cy="94.8" r="4" fill="#0066cc"/>
+<text xml:space="preserve" x="602.0" y="85.8" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="400" fill="#0066cc" text-anchor="middle">0.921</text>
+<circle cx="730.0" cy="106.2" r="4" fill="#0066cc"/>
+<text xml:space="preserve" x="730.0" y="97.2" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="400" fill="#0066cc" text-anchor="middle">0.895</text>
+<text xml:space="preserve" x="90.0" y="298.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="middle">0.0</text>
+<text xml:space="preserve" x="218.0" y="298.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="middle">0.2</text>
+<text xml:space="preserve" x="346.0" y="298.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="middle">0.4</text>
+<text xml:space="preserve" x="474.0" y="298.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="middle">0.6</text>
+<text xml:space="preserve" x="602.0" y="298.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="middle">0.8</text>
+<text xml:space="preserve" x="730.0" y="298.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="middle">1.0</text>
+<text xml:space="preserve" x="410.0" y="316.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4f5d73" text-anchor="middle">alpha (dense weight)</text>
+<line x1="24" y1="340" x2="50" y2="340" stroke="#b8915a" stroke-width="2.4"/>
+<text xml:space="preserve" x="58.0" y="344.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4f5d73" text-anchor="start">Hit@1</text>
+<line x1="122.0" y1="340" x2="148.0" y2="340" stroke="#0066cc" stroke-width="2.4" stroke-dasharray="5,4"/>
+<text xml:space="preserve" x="156.0" y="344.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4f5d73" text-anchor="start">MRR@10</text>
+</svg>
