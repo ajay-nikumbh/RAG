@@ -9,6 +9,10 @@ of these chapters, expanded with runnable code.
 | `01. RAG Fundamentals.pdf` | [02.01 RAG Fundamentals](../02.%20RAG%20Introduction/01.%20RAG%20Fundamentals/) |
 | `02. Documents, Data Sources & Ingestion for RAG.pdf` | [03.01 Ingestion Overview](../03.%20Data%20Ingestion/01.%20Ingestion%20Overview/) |
 
+## Learning schedule
+
+A day-by-day plan for the whole course, 1 January to 30 June 2027 at 4 hours a day: [Learning Schedule 2027](Learning%20Schedule%202027.md).
+
 ## Hybrid Search syllabus
 
 The second source is the Hybrid Search RAG syllabus (45 chapters plus 3 projects, former `Hybrid-RAG` repo). Both syllabi overlap heavily, so they were merged into one course of topic groups. Overlapping chapters became one chapter.
