@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 470" width="860" height="470" role="img" aria-labelledby="agent-trajectories-title agent-trajectories-desc">
+<title id="agent-trajectories-title">Agent trajectories for 10 questions</title>
+<desc id="agent-trajectories-desc">Real run: llama3.2 picks one JSON action per step; a step is a tool call or answer. Hatched end = stopped by the repeated-call guard.</desc>
+<rect width="860" height="470" fill="#ffffff"/>
+<rect x="0.5" y="0.5" width="859" height="469" rx="8" fill="none" stroke="#cecfcf"/>
+<text xml:space="preserve" x="24.0" y="32.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#161f34" text-anchor="start">What the agent did, step by step</text>
+<text xml:space="preserve" x="16.0" y="91.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#161f34" text-anchor="start">P1</text>
+<text xml:space="preserve" x="52.0" y="91.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="start">semantic search</text>
+<rect x="230" y="74" width="110" height="26" rx="5" fill="#7c8f6f" fill-opacity="0.9"/>
+<text xml:space="preserve" x="285.0" y="92.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">semantic</text>
+<rect x="348" y="74" width="110" height="26" rx="5" fill="#40668d" fill-opacity="0.9"/>
+<text xml:space="preserve" x="403.0" y="92.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">answer</text>
+<text xml:space="preserve" x="800.0" y="91.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#7c8f6f" text-anchor="middle">right</text>
+<text xml:space="preserve" x="16.0" y="127.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#161f34" text-anchor="start">P2</text>
+<text xml:space="preserve" x="52.0" y="127.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="start">semantic search</text>
+<rect x="230" y="110" width="110" height="26" rx="5" fill="#40668d" fill-opacity="0.9"/>
+<text xml:space="preserve" x="285.0" y="128.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">answer</text>
+<text xml:space="preserve" x="800.0" y="127.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#0066cc" text-anchor="middle">wrong</text>
+<text xml:space="preserve" x="16.0" y="163.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#161f34" text-anchor="start">P3</text>
+<text xml:space="preserve" x="52.0" y="163.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="start">semantic search</text>
+<rect x="230" y="146" width="110" height="26" rx="5" fill="#7c8f6f" fill-opacity="0.9"/>
+<text xml:space="preserve" x="285.0" y="164.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">semantic</text>
+<rect x="348" y="146" width="110" height="26" rx="5" fill="#7c8f6f" fill-opacity="0.9"/>
+<text xml:space="preserve" x="403.0" y="164.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">semantic</text>
+<rect x="466" y="146" width="110" height="26" rx="5" fill="#7c8f6f" fill-opacity="0.35" stroke="#161f34" stroke-dasharray="4,3"/>
+<text xml:space="preserve" x="521.0" y="164.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#161f34" text-anchor="middle">semantic</text>
+<text xml:space="preserve" x="800.0" y="163.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#7c8f6f" text-anchor="middle">right</text>
+<text xml:space="preserve" x="16.0" y="199.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#161f34" text-anchor="start">K1</text>
+<text xml:space="preserve" x="52.0" y="199.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="start">keyword search</text>
+<rect x="230" y="182" width="110" height="26" rx="5" fill="#7c8f6f" fill-opacity="0.9"/>
+<text xml:space="preserve" x="285.0" y="200.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">semantic</text>
+<rect x="348" y="182" width="110" height="26" rx="5" fill="#40668d" fill-opacity="0.9"/>
+<text xml:space="preserve" x="403.0" y="200.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">answer</text>
+<text xml:space="preserve" x="800.0" y="199.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#7c8f6f" text-anchor="middle">right</text>
+<text xml:space="preserve" x="16.0" y="235.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#161f34" text-anchor="start">K2</text>
+<text xml:space="preserve" x="52.0" y="235.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="start">keyword search</text>
+<rect x="230" y="218" width="110" height="26" rx="5" fill="#b8915a" fill-opacity="0.9"/>
+<text xml:space="preserve" x="285.0" y="236.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">keyword</text>
+<rect x="348" y="218" width="110" height="26" rx="5" fill="#b8915a" fill-opacity="0.35" stroke="#161f34" stroke-dasharray="4,3"/>
+<text xml:space="preserve" x="403.0" y="236.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#161f34" text-anchor="middle">keyword</text>
+<text xml:space="preserve" x="800.0" y="235.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#7c8f6f" text-anchor="middle">right</text>
+<text xml:space="preserve" x="16.0" y="271.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#161f34" text-anchor="start">K3</text>
+<text xml:space="preserve" x="52.0" y="271.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="start">keyword search</text>
+<rect x="230" y="254" width="110" height="26" rx="5" fill="#7c8f6f" fill-opacity="0.9"/>
+<text xml:space="preserve" x="285.0" y="272.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">semantic</text>
+<rect x="348" y="254" width="110" height="26" rx="5" fill="#40668d" fill-opacity="0.9"/>
+<text xml:space="preserve" x="403.0" y="272.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">answer</text>
+<text xml:space="preserve" x="800.0" y="271.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#7c8f6f" text-anchor="middle">right</text>
+<text xml:space="preserve" x="16.0" y="307.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#161f34" text-anchor="start">D1</text>
+<text xml:space="preserve" x="52.0" y="307.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="start">sql query</text>
+<rect x="230" y="290" width="110" height="26" rx="5" fill="#735a6c" fill-opacity="0.9"/>
+<text xml:space="preserve" x="285.0" y="308.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">sql</text>
+<rect x="348" y="290" width="110" height="26" rx="5" fill="#735a6c" fill-opacity="0.35" stroke="#161f34" stroke-dasharray="4,3"/>
+<text xml:space="preserve" x="403.0" y="308.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#161f34" text-anchor="middle">sql</text>
+<text xml:space="preserve" x="800.0" y="307.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#7c8f6f" text-anchor="middle">right</text>
+<text xml:space="preserve" x="16.0" y="343.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#161f34" text-anchor="start">D2</text>
+<text xml:space="preserve" x="52.0" y="343.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="start">sql query</text>
+<rect x="230" y="326" width="110" height="26" rx="5" fill="#735a6c" fill-opacity="0.9"/>
+<text xml:space="preserve" x="285.0" y="344.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">sql</text>
+<rect x="348" y="326" width="110" height="26" rx="5" fill="#735a6c" fill-opacity="0.35" stroke="#161f34" stroke-dasharray="4,3"/>
+<text xml:space="preserve" x="403.0" y="344.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#161f34" text-anchor="middle">sql</text>
+<text xml:space="preserve" x="800.0" y="343.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#0066cc" text-anchor="middle">wrong</text>
+<text xml:space="preserve" x="16.0" y="379.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#161f34" text-anchor="start">D3</text>
+<text xml:space="preserve" x="52.0" y="379.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="start">sql query</text>
+<rect x="230" y="362" width="110" height="26" rx="5" fill="#735a6c" fill-opacity="0.9"/>
+<text xml:space="preserve" x="285.0" y="380.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">sql</text>
+<rect x="348" y="362" width="110" height="26" rx="5" fill="#735a6c" fill-opacity="0.35" stroke="#161f34" stroke-dasharray="4,3"/>
+<text xml:space="preserve" x="403.0" y="380.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#161f34" text-anchor="middle">sql</text>
+<text xml:space="preserve" x="800.0" y="379.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#7c8f6f" text-anchor="middle">right</text>
+<text xml:space="preserve" x="16.0" y="415.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#161f34" text-anchor="start">X1</text>
+<text xml:space="preserve" x="52.0" y="415.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="start">keyword search</text>
+<rect x="230" y="398" width="110" height="26" rx="5" fill="#7c8f6f" fill-opacity="0.9"/>
+<text xml:space="preserve" x="285.0" y="416.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">semantic</text>
+<rect x="348" y="398" width="110" height="26" rx="5" fill="#b8915a" fill-opacity="0.9"/>
+<text xml:space="preserve" x="403.0" y="416.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">keyword</text>
+<rect x="466" y="398" width="110" height="26" rx="5" fill="#7c8f6f" fill-opacity="0.9"/>
+<text xml:space="preserve" x="521.0" y="416.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">semantic</text>
+<rect x="584" y="398" width="110" height="26" rx="5" fill="#7c8f6f" fill-opacity="0.35" stroke="#161f34" stroke-dasharray="4,3"/>
+<text xml:space="preserve" x="639.0" y="416.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#161f34" text-anchor="middle">semantic</text>
+<text xml:space="preserve" x="800.0" y="415.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#0066cc" text-anchor="middle">wrong</text>
+<text xml:space="preserve" x="800.0" y="62.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="middle">answer</text>
+<text xml:space="preserve" x="52.0" y="62.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="start">expected first tool</text>
+<line x1="24" y1="446" x2="50" y2="446" stroke="#7c8f6f" stroke-width="2.4"/>
+<text xml:space="preserve" x="58.0" y="450.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4f5d73" text-anchor="start">semantic</text>
+<line x1="143.6" y1="446" x2="169.6" y2="446" stroke="#b8915a" stroke-width="2.4"/>
+<text xml:space="preserve" x="177.6" y="450.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4f5d73" text-anchor="start">keyword</text>
+<line x1="256.0" y1="446" x2="282.0" y2="446" stroke="#735a6c" stroke-width="2.4"/>
+<text xml:space="preserve" x="290.0" y="450.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4f5d73" text-anchor="start">sql</text>
+<line x1="339.6" y1="446" x2="365.6" y2="446" stroke="#40668d" stroke-width="2.4"/>
+<text xml:space="preserve" x="373.6" y="450.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4f5d73" text-anchor="start">answer</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 330" width="820" height="330" role="img" aria-labelledby="agent-compare-title agent-compare-desc">
+<title id="agent-compare-title">Correct answers per question type: agent against fixed workflow</title>
+<desc id="agent-compare-desc">Real run. Agent: 3.2 LLM calls per question; fixed workflow: 1.0.</desc>
+<rect width="820" height="330" fill="#ffffff"/>
+<rect x="0.5" y="0.5" width="819" height="329" rx="8" fill="none" stroke="#cecfcf"/>
+<text xml:space="preserve" x="24.0" y="32.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#161f34" text-anchor="start">Where the agent earns its extra calls</text>
+<rect x="120" y="130.0" width="46" height="120.0" fill="#b8915a"/>
+<text xml:space="preserve" x="143.0" y="124.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#161f34" text-anchor="middle">2/3</text>
+<rect x="172" y="70.0" width="46" height="180.0" fill="#40668d"/>
+<text xml:space="preserve" x="195.0" y="64.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#161f34" text-anchor="middle">3/3</text>
+<text xml:space="preserve" x="169.0" y="270.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4f5d73" text-anchor="middle">plain words (P)</text>
+<rect x="290" y="70.0" width="46" height="180.0" fill="#b8915a"/>
+<text xml:space="preserve" x="313.0" y="64.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#161f34" text-anchor="middle">3/3</text>
+<rect x="342" y="70.0" width="46" height="180.0" fill="#40668d"/>
+<text xml:space="preserve" x="365.0" y="64.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#161f34" text-anchor="middle">3/3</text>
+<text xml:space="preserve" x="339.0" y="270.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4f5d73" text-anchor="middle">exact codes (K)</text>
+<rect x="460" y="130.0" width="46" height="120.0" fill="#b8915a"/>
+<text xml:space="preserve" x="483.0" y="124.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#161f34" text-anchor="middle">2/3</text>
+<rect x="512" y="250.0" width="46" height="0.0" fill="#40668d"/>
+<text xml:space="preserve" x="535.0" y="244.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#161f34" text-anchor="middle">0/3</text>
+<text xml:space="preserve" x="509.0" y="270.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4f5d73" text-anchor="middle">site data (D)</text>
+<rect x="630" y="250.0" width="46" height="0.0" fill="#b8915a"/>
+<text xml:space="preserve" x="653.0" y="244.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#161f34" text-anchor="middle">0/1</text>
+<rect x="682" y="250.0" width="46" height="0.0" fill="#40668d"/>
+<text xml:space="preserve" x="705.0" y="244.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#161f34" text-anchor="middle">0/1</text>
+<text xml:space="preserve" x="679.0" y="270.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4f5d73" text-anchor="middle">mixed (X)</text>
+<line x1="110" y1="250" x2="800" y2="250" stroke="#cecfcf"/>
+<line x1="24" y1="306" x2="50" y2="306" stroke="#b8915a" stroke-width="2.4"/>
+<text xml:space="preserve" x="58.0" y="310.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4f5d73" text-anchor="start">agent</text>
+<line x1="122.0" y1="306" x2="148.0" y2="306" stroke="#40668d" stroke-width="2.4"/>
+<text xml:space="preserve" x="156.0" y="310.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4f5d73" text-anchor="start">fixed workflow</text>
+</svg>
