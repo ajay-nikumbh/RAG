@@ -2,7 +2,7 @@
 
 # 13 · Advanced RAG Architectures
 
-<img src="https://img.shields.io/badge/Chapters-12-6366F1?style=for-the-badge" alt="chapters"/> <img src="https://img.shields.io/badge/Notes%20done-7-10B981?style=for-the-badge" alt="done"/>
+<img src="https://img.shields.io/badge/Chapters-12-6366F1?style=for-the-badge" alt="chapters"/> <img src="https://img.shields.io/badge/Notes%20done-8-10B981?style=for-the-badge" alt="done"/>
 
 **Corrective, self-reflective, agentic, graph, multimodal and structured-data RAG.**
 
@@ -48,7 +48,7 @@ flowchart TB
 <tr><td align="center">05</td><td><a href="05.%20Agentic%20RAG/notes/05.%20Agentic%20RAG.md"><b>Agentic RAG</b></a></td><td>Tool-calling retrievers, multi-hop reasoning, retry loops with LangGraph</td><td align="center">Medium</td><td align="center"><a href="05.%20Agentic%20RAG/notes/05.%20Agentic%20RAG.md">Read</a></td><td align="center">-</td><td align="center">Done</td></tr>
 <tr><td align="center">06</td><td><a href="06.%20Multi-Hop%20RAG/notes/06.%20Multi-Hop%20RAG.md"><b>Multi-Hop RAG</b></a></td><td>Query decomposition and evidence chaining across documents</td><td align="center">Medium</td><td align="center"><a href="06.%20Multi-Hop%20RAG/notes/06.%20Multi-Hop%20RAG.md">Read</a></td><td align="center">-</td><td align="center">Done</td></tr>
 <tr><td align="center">07</td><td><a href="07.%20RAPTOR/notes/07.%20RAPTOR.md"><b>RAPTOR</b></a></td><td>Recursive summarization trees for hierarchical retrieval</td><td align="center">Medium</td><td align="center"><a href="07.%20RAPTOR/notes/07.%20RAPTOR.md">Read</a></td><td align="center">-</td><td align="center">Done</td></tr>
-<tr><td align="center">08</td><td><b>Graph RAG</b></td><td>Knowledge graphs, community detection, local vs global search</td><td align="center">Medium</td><td align="center">-</td><td align="center">-</td><td align="center">Planned</td></tr>
+<tr><td align="center">08</td><td><a href="08.%20Graph%20RAG/notes/08.%20Graph%20RAG.md"><b>Graph RAG</b></a></td><td>Knowledge graphs, community detection, local vs global search</td><td align="center">Medium</td><td align="center"><a href="08.%20Graph%20RAG/notes/08.%20Graph%20RAG.md">Read</a></td><td align="center">-</td><td align="center">Done</td></tr>
 <tr><td align="center">09</td><td><b>Knowledge Graph and RAG</b></td><td>Entity linking, Cypher/SPARQL, hybrid vector + graph retrieval</td><td align="center">Medium</td><td align="center">-</td><td align="center">-</td><td align="center">Planned</td></tr>
 <tr><td align="center">10</td><td><b>Multimodal RAG</b></td><td>Text + images, CLIP-style embeddings, vision-language retrieval</td><td align="center">Medium</td><td align="center">-</td><td align="center">-</td><td align="center">Planned</td></tr>
 <tr><td align="center">11</td><td><b>Table RAG</b></td><td>Why serialization alone fails on numeric tables, and what to do instead</td><td align="center">Medium</td><td align="center">-</td><td align="center">-</td><td align="center">Planned</td></tr>

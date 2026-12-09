@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 320" width="820" height="320" role="img" aria-labelledby="graphrag-results-title graphrag-results-desc">
+<title id="graphrag-results-title">Basic search against graph local and global search</title>
+<desc id="graphrag-results-desc">Real run: local questions scored right (1) or wrong (0); global questions by the share of required facts in the answer.</desc>
+<rect width="820" height="320" fill="#ffffff"/>
+<rect x="0.5" y="0.5" width="819" height="319" rx="8" fill="none" stroke="#cecfcf"/>
+<text xml:space="preserve" x="24.0" y="32.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#161f34" text-anchor="start">Where the graph helps</text>
+<rect x="90" y="240.0" width="44" height="1.5" fill="#40668d"/>
+<text xml:space="preserve" x="112.0" y="234.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#161f34" text-anchor="middle">0.00</text>
+<rect x="140" y="240.0" width="44" height="1.5" fill="#7c8f6f"/>
+<text xml:space="preserve" x="162.0" y="234.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#161f34" text-anchor="middle">0.00</text>
+<text xml:space="preserve" x="137.0" y="258.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4f5d73" text-anchor="middle">L1 (local)</text>
+<rect x="230" y="240.0" width="44" height="1.5" fill="#40668d"/>
+<text xml:space="preserve" x="252.0" y="234.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#161f34" text-anchor="middle">0.00</text>
+<rect x="280" y="70.0" width="44" height="170.0" fill="#7c8f6f"/>
+<text xml:space="preserve" x="302.0" y="64.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#161f34" text-anchor="middle">1.00</text>
+<text xml:space="preserve" x="277.0" y="258.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4f5d73" text-anchor="middle">L2 (local)</text>
+<rect x="370" y="240.0" width="44" height="1.5" fill="#40668d"/>
+<text xml:space="preserve" x="392.0" y="234.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#161f34" text-anchor="middle">0.00</text>
+<rect x="420" y="70.0" width="44" height="170.0" fill="#7c8f6f"/>
+<text xml:space="preserve" x="442.0" y="64.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#161f34" text-anchor="middle">1.00</text>
+<text xml:space="preserve" x="417.0" y="258.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4f5d73" text-anchor="middle">L3 (local)</text>
+<rect x="510" y="112.5" width="44" height="127.5" fill="#40668d"/>
+<text xml:space="preserve" x="532.0" y="106.5" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#161f34" text-anchor="middle">0.75</text>
+<rect x="560" y="70.0" width="44" height="170.0" fill="#7c8f6f"/>
+<text xml:space="preserve" x="582.0" y="64.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#161f34" text-anchor="middle">1.00</text>
+<text xml:space="preserve" x="557.0" y="258.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4f5d73" text-anchor="middle">G1 (global)</text>
+<rect x="650" y="70.0" width="44" height="170.0" fill="#40668d"/>
+<text xml:space="preserve" x="672.0" y="64.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#161f34" text-anchor="middle">1.00</text>
+<rect x="700" y="70.0" width="44" height="170.0" fill="#7c8f6f"/>
+<text xml:space="preserve" x="722.0" y="64.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#161f34" text-anchor="middle">1.00</text>
+<text xml:space="preserve" x="697.0" y="258.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4f5d73" text-anchor="middle">G2 (global)</text>
+<line x1="80" y1="240" x2="790" y2="240" stroke="#cecfcf"/>
+<line x1="24" y1="296" x2="50" y2="296" stroke="#40668d" stroke-width="2.4"/>
+<text xml:space="preserve" x="58.0" y="300.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4f5d73" text-anchor="start">basic search</text>
+<line x1="172.4" y1="296" x2="198.4" y2="296" stroke="#7c8f6f" stroke-width="2.4"/>
+<text xml:space="preserve" x="206.4" y="300.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4f5d73" text-anchor="start">graph search</text>
+</svg>
