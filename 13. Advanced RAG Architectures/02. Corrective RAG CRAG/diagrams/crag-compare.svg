@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 300" width="820" height="300" role="img" aria-labelledby="crag-compare-title crag-compare-desc">
+<title id="crag-compare-title">Correct answers and context size for naive, always-on fallback and CRAG</title>
+<desc id="crag-compare-desc">Real run: 17 questions, llama3.2 generator.</desc>
+<rect width="820" height="300" fill="#ffffff"/>
+<rect x="0.5" y="0.5" width="819" height="299" rx="8" fill="none" stroke="#cecfcf"/>
+<text xml:space="preserve" x="24.0" y="32.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#161f34" text-anchor="start">Correct answers and chunks sent to the LLM</text>
+<text xml:space="preserve" x="150.0" y="92.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#161f34" text-anchor="end">naive</text>
+<rect x="164" y="70" width="152.9" height="32" fill="#40668d"/>
+<text xml:space="preserve" x="324.9" y="92.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#161f34" text-anchor="start">10/17</text>
+<rect x="520" y="70" width="90.0" height="32" fill="#735a6c"/>
+<text xml:space="preserve" x="618.0" y="92.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#161f34" text-anchor="start">3.0 chunks</text>
+<text xml:space="preserve" x="150.0" y="148.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#161f34" text-anchor="end">always both</text>
+<rect x="164" y="126" width="214.1" height="32" fill="#b8915a"/>
+<text xml:space="preserve" x="386.1" y="148.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#161f34" text-anchor="start">14/17</text>
+<rect x="520" y="126" width="180.0" height="32" fill="#735a6c"/>
+<text xml:space="preserve" x="708.0" y="148.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#161f34" text-anchor="start">6.0 chunks</text>
+<text xml:space="preserve" x="150.0" y="204.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#161f34" text-anchor="end">CRAG</text>
+<rect x="164" y="182" width="229.4" height="32" fill="#7c8f6f"/>
+<text xml:space="preserve" x="401.4" y="204.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#161f34" text-anchor="start">15/17</text>
+<rect x="520" y="182" width="47.6" height="32" fill="#735a6c"/>
+<text xml:space="preserve" x="575.6" y="204.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#161f34" text-anchor="start">1.6 chunks</text>
+<text xml:space="preserve" x="164.0" y="60.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#4f5d73" text-anchor="start">Correct answers</text>
+<text xml:space="preserve" x="520.0" y="60.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#4f5d73" text-anchor="start">Chunks per question</text>
+<text xml:space="preserve" x="24.0" y="270.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4f5d73" text-anchor="start">CRAG falls back only when the evaluator asks for it, so it sends fewer chunks than searching both sources every time.</text>
+</svg>

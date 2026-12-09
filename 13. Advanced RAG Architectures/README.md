@@ -2,7 +2,7 @@
 
 # 13 · Advanced RAG Architectures
 
-<img src="https://img.shields.io/badge/Chapters-12-6366F1?style=for-the-badge" alt="chapters"/> <img src="https://img.shields.io/badge/Notes%20done-1-10B981?style=for-the-badge" alt="done"/>
+<img src="https://img.shields.io/badge/Chapters-12-6366F1?style=for-the-badge" alt="chapters"/> <img src="https://img.shields.io/badge/Notes%20done-2-10B981?style=for-the-badge" alt="done"/>
 
 **Corrective, self-reflective, agentic, graph, multimodal and structured-data RAG.**
 
@@ -42,7 +42,7 @@ flowchart TB
 <thead><tr><th width="6%">Sr&nbsp;No</th><th width="22%">Chapter</th><th width="46%">Key Concepts</th><th width="8%">Interview Priority</th><th width="6%">Notes</th><th width="6%">Notebook</th><th width="6%">Status</th></tr></thead>
 <tbody>
 <tr><td align="center">01</td><td><a href="01.%20Advanced%20RAG%20Architectures/notes/01.%20Advanced%20RAG%20Architectures.md"><b>Advanced RAG Architectures</b></a></td><td>Naive vs advanced vs modular RAG, where each variant earns its complexity</td><td align="center">Medium</td><td align="center"><a href="01.%20Advanced%20RAG%20Architectures/notes/01.%20Advanced%20RAG%20Architectures.md">Read</a></td><td align="center">-</td><td align="center">Done</td></tr>
-<tr><td align="center">02</td><td><b>Corrective RAG CRAG</b></td><td>Relevance grading and web-search fallback when retrieval confidence is low</td><td align="center">Medium</td><td align="center">-</td><td align="center">-</td><td align="center">Planned</td></tr>
+<tr><td align="center">02</td><td><a href="02.%20Corrective%20RAG%20CRAG/notes/02.%20Corrective%20RAG%20CRAG.md"><b>Corrective RAG CRAG</b></a></td><td>Relevance grading and web-search fallback when retrieval confidence is low</td><td align="center">Medium</td><td align="center"><a href="02.%20Corrective%20RAG%20CRAG/notes/02.%20Corrective%20RAG%20CRAG.md">Read</a></td><td align="center">-</td><td align="center">Done</td></tr>
 <tr><td align="center">03</td><td><b>Self-RAG</b></td><td>Reflection tokens: the model checking its own retrieval and output</td><td align="center">Medium</td><td align="center">-</td><td align="center">-</td><td align="center">Planned</td></tr>
 <tr><td align="center">04</td><td><b>Adaptive RAG</b></td><td>Routing simple vs complex queries to different retrieval strategies</td><td align="center">Medium</td><td align="center">-</td><td align="center">-</td><td align="center">Planned</td></tr>
 <tr><td align="center">05</td><td><b>Agentic RAG</b></td><td>Tool-calling retrievers, multi-hop reasoning, retry loops with LangGraph</td><td align="center">Medium</td><td align="center">-</td><td align="center">-</td><td align="center">Planned</td></tr>

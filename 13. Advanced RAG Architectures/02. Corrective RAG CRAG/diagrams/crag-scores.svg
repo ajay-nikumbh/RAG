@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 330" width="820" height="330" role="img" aria-labelledby="crag-scores-title crag-scores-desc">
+<title id="crag-scores-title">Evaluator scores of 17 questions with the CRAG thresholds</title>
+<desc id="crag-scores-desc">Real run: green = the handbook Top-3 holds the answer, red = it does not. Top: cosine of the best chunk; bottom: llama3.2 P(yes).</desc>
+<rect width="820" height="330" fill="#ffffff"/>
+<rect x="0.5" y="0.5" width="819" height="329" rx="8" fill="none" stroke="#cecfcf"/>
+<text xml:space="preserve" x="24.0" y="32.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#161f34" text-anchor="start">Where the thresholds cut: cosine vs LLM evaluator</text>
+<rect x="140.0" y="70" width="217.0" height="70" fill="#FDECEA"/>
+<text xml:space="preserve" x="248.5" y="64.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#4f5d73" text-anchor="middle">Incorrect</text>
+<rect x="357.0" y="70" width="93.0" height="70" fill="#FFF6E0"/>
+<text xml:space="preserve" x="403.5" y="64.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#4f5d73" text-anchor="middle">Ambiguous</text>
+<rect x="450.0" y="70" width="310.0" height="70" fill="#EAF5EC"/>
+<text xml:space="preserve" x="605.0" y="64.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#4f5d73" text-anchor="middle">Correct</text>
+<line x1="357.0" y1="70" x2="357.0" y2="240" stroke="#161f34" stroke-dasharray="5,4"/>
+<text xml:space="preserve" x="351.0" y="258.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#161f34" text-anchor="end">T_low = 0.35</text>
+<line x1="450.0" y1="70" x2="450.0" y2="240" stroke="#161f34" stroke-dasharray="5,4"/>
+<text xml:space="preserve" x="456.0" y="258.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#161f34" text-anchor="start">T_high = 0.5</text>
+<rect x="140" y="170" width="620" height="70" fill="#f3f3f4"/>
+<text xml:space="preserve" x="128.0" y="109.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#161f34" text-anchor="end">cosine</text>
+<circle cx="677.7" cy="96" r="5.5" fill="#7c8f6f" fill-opacity="0.9"/>
+<circle cx="630.5" cy="105" r="5.5" fill="#7c8f6f" fill-opacity="0.9"/>
+<circle cx="611.5" cy="114" r="5.5" fill="#7c8f6f" fill-opacity="0.9"/>
+<circle cx="619.8" cy="96" r="5.5" fill="#7c8f6f" fill-opacity="0.9"/>
+<circle cx="470.6" cy="105" r="5.5" fill="#7c8f6f" fill-opacity="0.9"/>
+<circle cx="417.3" cy="114" r="5.5" fill="#7c8f6f" fill-opacity="0.9"/>
+<circle cx="505.9" cy="96" r="5.5" fill="#7c8f6f" fill-opacity="0.9"/>
+<circle cx="400.5" cy="105" r="5.5" fill="#7c8f6f" fill-opacity="0.9"/>
+<circle cx="206.5" cy="114" r="5.5" fill="#0066cc" fill-opacity="0.9"/>
+<circle cx="652.6" cy="96" r="5.5" fill="#7c8f6f" fill-opacity="0.9"/>
+<circle cx="234.7" cy="105" r="5.5" fill="#0066cc" fill-opacity="0.9"/>
+<circle cx="369.4" cy="114" r="5.5" fill="#0066cc" fill-opacity="0.9"/>
+<circle cx="208.1" cy="96" r="5.5" fill="#0066cc" fill-opacity="0.9"/>
+<circle cx="334.1" cy="105" r="5.5" fill="#0066cc" fill-opacity="0.9"/>
+<circle cx="355.2" cy="114" r="5.5" fill="#0066cc" fill-opacity="0.9"/>
+<circle cx="387.0" cy="96" r="5.5" fill="#0066cc" fill-opacity="0.9"/>
+<circle cx="361.4" cy="105" r="5.5" fill="#0066cc" fill-opacity="0.9"/>
+<text xml:space="preserve" x="128.0" y="209.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#161f34" text-anchor="end">LLM P(yes)</text>
+<circle cx="743.4" cy="196" r="5.5" fill="#7c8f6f" fill-opacity="0.9"/>
+<circle cx="550.7" cy="205" r="5.5" fill="#7c8f6f" fill-opacity="0.9"/>
+<circle cx="623.0" cy="214" r="5.5" fill="#7c8f6f" fill-opacity="0.9"/>
+<circle cx="650.2" cy="196" r="5.5" fill="#7c8f6f" fill-opacity="0.9"/>
+<circle cx="717.9" cy="205" r="5.5" fill="#7c8f6f" fill-opacity="0.9"/>
+<circle cx="558.8" cy="214" r="5.5" fill="#7c8f6f" fill-opacity="0.9"/>
+<circle cx="726.3" cy="196" r="5.5" fill="#7c8f6f" fill-opacity="0.9"/>
+<circle cx="573.4" cy="205" r="5.5" fill="#7c8f6f" fill-opacity="0.9"/>
+<circle cx="398.4" cy="214" r="5.5" fill="#0066cc" fill-opacity="0.9"/>
+<circle cx="637.9" cy="196" r="5.5" fill="#7c8f6f" fill-opacity="0.9"/>
+<circle cx="648.3" cy="205" r="5.5" fill="#0066cc" fill-opacity="0.9"/>
+<circle cx="600.9" cy="214" r="5.5" fill="#0066cc" fill-opacity="0.9"/>
+<circle cx="502.5" cy="196" r="5.5" fill="#0066cc" fill-opacity="0.9"/>
+<circle cx="547.1" cy="205" r="5.5" fill="#0066cc" fill-opacity="0.9"/>
+<circle cx="423.4" cy="214" r="5.5" fill="#0066cc" fill-opacity="0.9"/>
+<circle cx="599.9" cy="196" r="5.5" fill="#0066cc" fill-opacity="0.9"/>
+<circle cx="573.6" cy="205" r="5.5" fill="#0066cc" fill-opacity="0.9"/>
+<text xml:space="preserve" x="140.0" y="280.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="middle">0.00</text>
+<text xml:space="preserve" x="295.0" y="280.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="middle">0.25</text>
+<text xml:space="preserve" x="450.0" y="280.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="middle">0.50</text>
+<text xml:space="preserve" x="605.0" y="280.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="middle">0.75</text>
+<text xml:space="preserve" x="760.0" y="280.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="middle">1.00</text>
+<line x1="24" y1="308" x2="50" y2="308" stroke="#7c8f6f" stroke-width="2.4"/>
+<text xml:space="preserve" x="58.0" y="312.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4f5d73" text-anchor="start">good primary retrieval</text>
+<line x1="244.4" y1="308" x2="270.4" y2="308" stroke="#0066cc" stroke-width="2.4"/>
+<text xml:space="preserve" x="278.4" y="312.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4f5d73" text-anchor="start">bad primary retrieval</text>
+</svg>
