@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 300" width="820" height="300" role="img" aria-labelledby="selfrag-compare-title selfrag-compare-desc">
+<title id="selfrag-compare-title">Correct answers and LLM calls for always-retrieve and Self-RAG-style pipelines</title>
+<desc id="selfrag-compare-desc">Real run: 16 questions, llama3.2 as generator and critic.</desc>
+<rect width="820" height="300" fill="#ffffff"/>
+<rect x="0.5" y="0.5" width="819" height="299" rx="8" fill="none" stroke="#cecfcf"/>
+<text xml:space="preserve" x="24.0" y="32.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#161f34" text-anchor="start">Reflection buys answers with LLM calls</text>
+<text xml:space="preserve" x="200.0" y="92.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#161f34" text-anchor="end">always retrieve</text>
+<rect x="214" y="70" width="143.8" height="32" fill="#40668d"/>
+<text xml:space="preserve" x="365.8" y="92.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#161f34" text-anchor="start">10/16</text>
+<rect x="540" y="70" width="21.2" height="32" fill="#735a6c"/>
+<text xml:space="preserve" x="569.2" y="92.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#161f34" text-anchor="start">1.0 calls</text>
+<text xml:space="preserve" x="200.0" y="148.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#161f34" text-anchor="end">Self-RAG style</text>
+<rect x="214" y="126" width="201.2" height="32" fill="#b8915a"/>
+<text xml:space="preserve" x="423.2" y="148.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#161f34" text-anchor="start">14/16</text>
+<rect x="540" y="126" width="156.7" height="32" fill="#735a6c"/>
+<text xml:space="preserve" x="704.7" y="148.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#161f34" text-anchor="start">7.4 calls</text>
+<text xml:space="preserve" x="200.0" y="204.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#161f34" text-anchor="end">Self-RAG + IsSup gate</text>
+<rect x="214" y="182" width="186.9" height="32" fill="#7c8f6f"/>
+<text xml:space="preserve" x="408.9" y="204.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#161f34" text-anchor="start">13/16</text>
+<rect x="540" y="182" width="156.7" height="32" fill="#735a6c"/>
+<text xml:space="preserve" x="704.7" y="204.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#161f34" text-anchor="start">7.4 calls</text>
+<text xml:space="preserve" x="214.0" y="60.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#4f5d73" text-anchor="start">Correct answers</text>
+<text xml:space="preserve" x="540.0" y="60.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#4f5d73" text-anchor="start">LLM calls per question</text>
+<text xml:space="preserve" x="24.0" y="270.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4f5d73" text-anchor="start">The gate trades one answer (G6) for removing the unsupported Q08 answer.</text>
+</svg>
