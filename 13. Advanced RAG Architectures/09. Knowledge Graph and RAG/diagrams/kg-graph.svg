@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 380" width="860" height="380" role="img" aria-labelledby="kg-graph-title kg-graph-desc">
+<title id="kg-graph-title">The curated knowledge graph and the K1 meta-path</title>
+<desc id="kg-graph-desc">Real graph: 23 entities, 24 facts. Accent = the path Nordwerk -&gt; Tres Cantos -&gt; Spain &lt;- W-12 -&gt; report.</desc>
+<rect width="860" height="380" fill="#ffffff"/>
+<rect x="0.5" y="0.5" width="859" height="379" rx="8" fill="none" stroke="#cecfcf"/>
+<text xml:space="preserve" x="24.0" y="32.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#161f34" text-anchor="start">Company -&gt; Site -&gt; Country &lt;- Regulation -&gt; Obligation</text>
+<text xml:space="preserve" x="80.0" y="70.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#4f5d73" text-anchor="middle">Company</text>
+<text xml:space="preserve" x="255.0" y="70.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#4f5d73" text-anchor="middle">Site</text>
+<text xml:space="preserve" x="430.0" y="70.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#4f5d73" text-anchor="middle">Country</text>
+<text xml:space="preserve" x="605.0" y="70.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#4f5d73" text-anchor="middle">Regulation</text>
+<text xml:space="preserve" x="780.0" y="70.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#4f5d73" text-anchor="middle">Obligation</text>
+<line x1="80" y1="95" x2="255" y2="95" stroke="#0066cc" stroke-width="2.6"/>
+<line x1="80" y1="95" x2="255" y2="157" stroke="#cecfcf" stroke-width="1.2"/>
+<line x1="80" y1="157" x2="255" y2="219" stroke="#cecfcf" stroke-width="1.2"/>
+<line x1="80" y1="219" x2="255" y2="281" stroke="#cecfcf" stroke-width="1.2"/>
+<line x1="255" y1="95" x2="430" y2="95" stroke="#0066cc" stroke-width="2.6"/>
+<line x1="255" y1="157" x2="430" y2="95" stroke="#cecfcf" stroke-width="1.2"/>
+<line x1="255" y1="219" x2="430" y2="157" stroke="#cecfcf" stroke-width="1.2"/>
+<line x1="255" y1="281" x2="430" y2="219" stroke="#cecfcf" stroke-width="1.2"/>
+<line x1="605" y1="95" x2="430" y2="95" stroke="#0066cc" stroke-width="2.6"/>
+<line x1="605" y1="95" x2="780" y2="95" stroke="#0066cc" stroke-width="2.6"/>
+<line x1="605" y1="157" x2="430" y2="157" stroke="#cecfcf" stroke-width="1.2"/>
+<line x1="605" y1="157" x2="780" y2="157" stroke="#cecfcf" stroke-width="1.2"/>
+<line x1="605" y1="219" x2="430" y2="219" stroke="#cecfcf" stroke-width="1.2"/>
+<line x1="605" y1="219" x2="780" y2="219" stroke="#cecfcf" stroke-width="1.2"/>
+<line x1="605" y1="281" x2="430" y2="281" stroke="#cecfcf" stroke-width="1.2"/>
+<line x1="605" y1="281" x2="780" y2="281" stroke="#cecfcf" stroke-width="1.2"/>
+<rect x="26" y="82" width="109" height="26" rx="6" fill="#f3f3f4" stroke="#40668d"/>
+<text xml:space="preserve" x="80.0" y="99.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#161f34" text-anchor="middle">Nordwerk GmbH</text>
+<rect x="43" y="144" width="74" height="26" rx="6" fill="#f3f3f4" stroke="#40668d"/>
+<text xml:space="preserve" x="80.0" y="161.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#161f34" text-anchor="middle">Lumen SA</text>
+<rect x="22" y="206" width="116" height="26" rx="6" fill="#f3f3f4" stroke="#40668d"/>
+<text xml:space="preserve" x="80.0" y="223.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#161f34" text-anchor="middle">Brightcell Ltd</text>
+<rect x="208" y="82" width="95" height="26" rx="6" fill="#f3f3f4" stroke="#40668d"/>
+<text xml:space="preserve" x="255.0" y="99.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#161f34" text-anchor="middle">Tres Cantos</text>
+<rect x="218" y="144" width="74" height="26" rx="6" fill="#f3f3f4" stroke="#40668d"/>
+<text xml:space="preserve" x="255.0" y="161.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#161f34" text-anchor="middle">Valencia</text>
+<rect x="232" y="206" width="46" height="26" rx="6" fill="#f3f3f4" stroke="#40668d"/>
+<text xml:space="preserve" x="255.0" y="223.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#161f34" text-anchor="middle">Lyon</text>
+<rect x="232" y="268" width="46" height="26" rx="6" fill="#f3f3f4" stroke="#40668d"/>
+<text xml:space="preserve" x="255.0" y="285.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#161f34" text-anchor="middle">Graz</text>
+<rect x="404" y="82" width="53" height="26" rx="6" fill="#f3f3f4" stroke="#40668d"/>
+<text xml:space="preserve" x="430.0" y="99.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#161f34" text-anchor="middle">Spain</text>
+<rect x="400" y="144" width="60" height="26" rx="6" fill="#f3f3f4" stroke="#40668d"/>
+<text xml:space="preserve" x="430.0" y="161.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#161f34" text-anchor="middle">France</text>
+<rect x="396" y="206" width="67" height="26" rx="6" fill="#f3f3f4" stroke="#40668d"/>
+<text xml:space="preserve" x="430.0" y="223.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#161f34" text-anchor="middle">Austria</text>
+<rect x="396" y="268" width="67" height="26" rx="6" fill="#f3f3f4" stroke="#40668d"/>
+<text xml:space="preserve" x="430.0" y="285.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#161f34" text-anchor="middle">Germany</text>
+<rect x="582" y="82" width="46" height="26" rx="6" fill="#f3f3f4" stroke="#40668d"/>
+<text xml:space="preserve" x="605.0" y="99.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#161f34" text-anchor="middle">W-12</text>
+<rect x="530" y="144" width="150" height="26" rx="6" fill="#f3f3f4" stroke="#40668d"/>
+<text xml:space="preserve" x="605.0" y="161.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#161f34" text-anchor="middle">Water Reporting Decree</text>
+<rect x="558" y="206" width="95" height="26" rx="6" fill="#f3f3f4" stroke="#40668d"/>
+<text xml:space="preserve" x="605.0" y="223.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#161f34" text-anchor="middle">Battery Act</text>
+<rect x="550" y="268" width="109" height="26" rx="6" fill="#f3f3f4" stroke="#40668d"/>
+<text xml:space="preserve" x="605.0" y="285.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#161f34" text-anchor="middle">Packaging Act</text>
+<rect x="705" y="82" width="150" height="26" rx="6" fill="#f3f3f4" stroke="#40668d"/>
+<text xml:space="preserve" x="780.0" y="99.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#161f34" text-anchor="middle">annual water-use report</text>
+<rect x="705" y="144" width="150" height="26" rx="6" fill="#f3f3f4" stroke="#40668d"/>
+<text xml:space="preserve" x="780.0" y="161.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#161f34" text-anchor="middle">water-use declaration</text>
+<rect x="705" y="206" width="150" height="26" rx="6" fill="#f3f3f4" stroke="#40668d"/>
+<text xml:space="preserve" x="780.0" y="223.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#161f34" text-anchor="middle">annual cell-production report</text>
+<rect x="705" y="268" width="150" height="26" rx="6" fill="#f3f3f4" stroke="#40668d"/>
+<text xml:space="preserve" x="780.0" y="285.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#161f34" text-anchor="middle">packaging registration</text>
+</svg>

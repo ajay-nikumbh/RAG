@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 260" width="820" height="260" role="img" aria-labelledby="kg-results-title kg-results-desc">
+<title id="kg-results-title">Right or wrong per question for three retrieval methods</title>
+<desc id="kg-results-desc">Real run: llama3.2 writes the SPARQL and explains every answer; the meta-path and the rules are plain code.</desc>
+<rect width="820" height="260" fill="#ffffff"/>
+<rect x="0.5" y="0.5" width="819" height="259" rx="8" fill="none" stroke="#cecfcf"/>
+<text xml:space="preserve" x="24.0" y="32.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#161f34" text-anchor="start">Who answers the relationship questions?</text>
+<text xml:space="preserve" x="280.0" y="62.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#161f34" text-anchor="middle">K1</text>
+<text xml:space="preserve" x="380.0" y="62.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#161f34" text-anchor="middle">K2</text>
+<text xml:space="preserve" x="480.0" y="62.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#161f34" text-anchor="middle">K3</text>
+<text xml:space="preserve" x="580.0" y="62.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#161f34" text-anchor="middle">K4</text>
+<text xml:space="preserve" x="680.0" y="62.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#161f34" text-anchor="middle">K5</text>
+<text xml:space="preserve" x="218.0" y="97.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#161f34" text-anchor="end">vector RAG</text>
+<rect x="234" y="74" width="92" height="36" rx="5" fill="#0066cc" fill-opacity="0.3"/>
+<text xml:space="preserve" x="280.0" y="97.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#161f34" text-anchor="middle">wrong</text>
+<rect x="334" y="74" width="92" height="36" rx="5" fill="#7c8f6f" fill-opacity="0.9"/>
+<text xml:space="preserve" x="380.0" y="97.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#161f34" text-anchor="middle">right</text>
+<rect x="434" y="74" width="92" height="36" rx="5" fill="#7c8f6f" fill-opacity="0.9"/>
+<text xml:space="preserve" x="480.0" y="97.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#161f34" text-anchor="middle">right</text>
+<rect x="534" y="74" width="92" height="36" rx="5" fill="#0066cc" fill-opacity="0.3"/>
+<text xml:space="preserve" x="580.0" y="97.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#161f34" text-anchor="middle">wrong</text>
+<rect x="634" y="74" width="92" height="36" rx="5" fill="#0066cc" fill-opacity="0.3"/>
+<text xml:space="preserve" x="680.0" y="97.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#161f34" text-anchor="middle">wrong</text>
+<text xml:space="preserve" x="218.0" y="141.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#161f34" text-anchor="end">text-to-SPARQL</text>
+<rect x="234" y="118" width="92" height="36" rx="5" fill="#0066cc" fill-opacity="0.3"/>
+<text xml:space="preserve" x="280.0" y="141.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#161f34" text-anchor="middle">wrong</text>
+<rect x="334" y="118" width="92" height="36" rx="5" fill="#0066cc" fill-opacity="0.3"/>
+<text xml:space="preserve" x="380.0" y="141.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#161f34" text-anchor="middle">wrong</text>
+<rect x="434" y="118" width="92" height="36" rx="5" fill="#0066cc" fill-opacity="0.3"/>
+<text xml:space="preserve" x="480.0" y="141.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#161f34" text-anchor="middle">wrong</text>
+<rect x="534" y="118" width="92" height="36" rx="5" fill="#0066cc" fill-opacity="0.3"/>
+<text xml:space="preserve" x="580.0" y="141.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#161f34" text-anchor="middle">wrong</text>
+<rect x="634" y="118" width="92" height="36" rx="5" fill="#0066cc" fill-opacity="0.3"/>
+<text xml:space="preserve" x="680.0" y="141.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#161f34" text-anchor="middle">wrong</text>
+<text xml:space="preserve" x="218.0" y="185.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#161f34" text-anchor="end">KG meta-path + rules</text>
+<rect x="234" y="162" width="92" height="36" rx="5" fill="#7c8f6f" fill-opacity="0.9"/>
+<text xml:space="preserve" x="280.0" y="185.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#161f34" text-anchor="middle">right</text>
+<rect x="334" y="162" width="92" height="36" rx="5" fill="#7c8f6f" fill-opacity="0.9"/>
+<text xml:space="preserve" x="380.0" y="185.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#161f34" text-anchor="middle">right</text>
+<rect x="434" y="162" width="92" height="36" rx="5" fill="#7c8f6f" fill-opacity="0.9"/>
+<text xml:space="preserve" x="480.0" y="185.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#161f34" text-anchor="middle">right</text>
+<rect x="534" y="162" width="92" height="36" rx="5" fill="#7c8f6f" fill-opacity="0.9"/>
+<text xml:space="preserve" x="580.0" y="185.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#161f34" text-anchor="middle">right</text>
+<rect x="634" y="162" width="92" height="36" rx="5" fill="#7c8f6f" fill-opacity="0.9"/>
+<text xml:space="preserve" x="680.0" y="185.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#161f34" text-anchor="middle">right</text>
+</svg>
