@@ -2,7 +2,7 @@
 
 # 13 · Advanced RAG Architectures
 
-<img src="https://img.shields.io/badge/Chapters-12-6366F1?style=for-the-badge" alt="chapters"/> <img src="https://img.shields.io/badge/Notes%20done-4-10B981?style=for-the-badge" alt="done"/>
+<img src="https://img.shields.io/badge/Chapters-12-6366F1?style=for-the-badge" alt="chapters"/> <img src="https://img.shields.io/badge/Notes%20done-5-10B981?style=for-the-badge" alt="done"/>
 
 **Corrective, self-reflective, agentic, graph, multimodal and structured-data RAG.**
 
@@ -44,7 +44,7 @@ flowchart TB
 <tr><td align="center">01</td><td><a href="01.%20Advanced%20RAG%20Architectures/notes/01.%20Advanced%20RAG%20Architectures.md"><b>Advanced RAG Architectures</b></a></td><td>Naive vs advanced vs modular RAG, where each variant earns its complexity</td><td align="center">Medium</td><td align="center"><a href="01.%20Advanced%20RAG%20Architectures/notes/01.%20Advanced%20RAG%20Architectures.md">Read</a></td><td align="center">-</td><td align="center">Done</td></tr>
 <tr><td align="center">02</td><td><a href="02.%20Corrective%20RAG%20CRAG/notes/02.%20Corrective%20RAG%20CRAG.md"><b>Corrective RAG CRAG</b></a></td><td>Relevance grading and web-search fallback when retrieval confidence is low</td><td align="center">Medium</td><td align="center"><a href="02.%20Corrective%20RAG%20CRAG/notes/02.%20Corrective%20RAG%20CRAG.md">Read</a></td><td align="center">-</td><td align="center">Done</td></tr>
 <tr><td align="center">03</td><td><a href="03.%20Self-RAG/notes/03.%20Self-RAG.md"><b>Self-RAG</b></a></td><td>Reflection tokens: the model checking its own retrieval and output</td><td align="center">Medium</td><td align="center"><a href="03.%20Self-RAG/notes/03.%20Self-RAG.md">Read</a></td><td align="center">-</td><td align="center">Done</td></tr>
-<tr><td align="center">04</td><td><b>Adaptive RAG</b></td><td>Routing simple vs complex queries to different retrieval strategies</td><td align="center">Medium</td><td align="center">-</td><td align="center">-</td><td align="center">Planned</td></tr>
+<tr><td align="center">04</td><td><a href="04.%20Adaptive%20RAG/notes/04.%20Adaptive%20RAG.md"><b>Adaptive RAG</b></a></td><td>Routing simple vs complex queries to different retrieval strategies</td><td align="center">Medium</td><td align="center"><a href="04.%20Adaptive%20RAG/notes/04.%20Adaptive%20RAG.md">Read</a></td><td align="center">-</td><td align="center">Done</td></tr>
 <tr><td align="center">05</td><td><b>Agentic RAG</b></td><td>Tool-calling retrievers, multi-hop reasoning, retry loops with LangGraph</td><td align="center">Medium</td><td align="center">-</td><td align="center">-</td><td align="center">Planned</td></tr>
 <tr><td align="center">06</td><td><b>Multi-Hop RAG</b></td><td>Query decomposition and evidence chaining across documents</td><td align="center">Medium</td><td align="center">-</td><td align="center">-</td><td align="center">Planned</td></tr>
 <tr><td align="center">07</td><td><a href="07.%20RAPTOR/notes/07.%20RAPTOR.md"><b>RAPTOR</b></a></td><td>Recursive summarization trees for hierarchical retrieval</td><td align="center">Medium</td><td align="center"><a href="07.%20RAPTOR/notes/07.%20RAPTOR.md">Read</a></td><td align="center">-</td><td align="center">Done</td></tr>

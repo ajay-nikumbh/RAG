@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 300" width="860" height="300" role="img" aria-labelledby="adaptive-matrix-title adaptive-matrix-desc">
+<title id="adaptive-matrix-title">Which strategy answers which question</title>
+<desc id="adaptive-matrix-desc">Real run: llama3.2 with hybrid retrieval over 24 chunks. Dark green = right, pale = wrong; the label is the simplest strategy that is right.</desc>
+<rect width="860" height="300" fill="#ffffff"/>
+<rect x="0.5" y="0.5" width="859" height="299" rx="8" fill="none" stroke="#cecfcf"/>
+<text xml:space="preserve" x="24.0" y="32.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#161f34" text-anchor="start">The simplest sufficient strategy per question</text>
+<text xml:space="preserve" x="172.0" y="62.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#161f34" text-anchor="middle">G1</text>
+<rect x="153" y="73" width="38" height="34" rx="4" fill="#7c8f6f" fill-opacity="0.9"/>
+<rect x="153" y="113" width="38" height="34" rx="4" fill="#0066cc" fill-opacity="0.35"/>
+<rect x="153" y="153" width="38" height="34" rx="4" fill="#0066cc" fill-opacity="0.35"/>
+<text xml:space="preserve" x="172.0" y="212.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#161f34" text-anchor="middle">A</text>
+<text xml:space="preserve" x="216.0" y="62.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#161f34" text-anchor="middle">G2</text>
+<rect x="197" y="73" width="38" height="34" rx="4" fill="#7c8f6f" fill-opacity="0.9"/>
+<rect x="197" y="113" width="38" height="34" rx="4" fill="#0066cc" fill-opacity="0.35"/>
+<rect x="197" y="153" width="38" height="34" rx="4" fill="#0066cc" fill-opacity="0.35"/>
+<text xml:space="preserve" x="216.0" y="212.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#161f34" text-anchor="middle">A</text>
+<text xml:space="preserve" x="260.0" y="62.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#161f34" text-anchor="middle">G3</text>
+<rect x="241" y="73" width="38" height="34" rx="4" fill="#7c8f6f" fill-opacity="0.9"/>
+<rect x="241" y="113" width="38" height="34" rx="4" fill="#0066cc" fill-opacity="0.35"/>
+<rect x="241" y="153" width="38" height="34" rx="4" fill="#7c8f6f" fill-opacity="0.9"/>
+<text xml:space="preserve" x="260.0" y="212.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#161f34" text-anchor="middle">A</text>
+<text xml:space="preserve" x="304.0" y="62.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#161f34" text-anchor="middle">G4</text>
+<rect x="285" y="73" width="38" height="34" rx="4" fill="#7c8f6f" fill-opacity="0.9"/>
+<rect x="285" y="113" width="38" height="34" rx="4" fill="#0066cc" fill-opacity="0.35"/>
+<rect x="285" y="153" width="38" height="34" rx="4" fill="#0066cc" fill-opacity="0.35"/>
+<text xml:space="preserve" x="304.0" y="212.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#161f34" text-anchor="middle">A</text>
+<text xml:space="preserve" x="348.0" y="62.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#161f34" text-anchor="middle">G5</text>
+<rect x="329" y="73" width="38" height="34" rx="4" fill="#7c8f6f" fill-opacity="0.9"/>
+<rect x="329" y="113" width="38" height="34" rx="4" fill="#0066cc" fill-opacity="0.35"/>
+<rect x="329" y="153" width="38" height="34" rx="4" fill="#0066cc" fill-opacity="0.35"/>
+<text xml:space="preserve" x="348.0" y="212.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#161f34" text-anchor="middle">A</text>
+<text xml:space="preserve" x="392.0" y="62.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#161f34" text-anchor="middle">Q01</text>
+<rect x="373" y="73" width="38" height="34" rx="4" fill="#0066cc" fill-opacity="0.35"/>
+<rect x="373" y="113" width="38" height="34" rx="4" fill="#7c8f6f" fill-opacity="0.9"/>
+<rect x="373" y="153" width="38" height="34" rx="4" fill="#7c8f6f" fill-opacity="0.9"/>
+<text xml:space="preserve" x="392.0" y="212.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#161f34" text-anchor="middle">B</text>
+<text xml:space="preserve" x="436.0" y="62.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#161f34" text-anchor="middle">Q02</text>
+<rect x="417" y="73" width="38" height="34" rx="4" fill="#0066cc" fill-opacity="0.35"/>
+<rect x="417" y="113" width="38" height="34" rx="4" fill="#7c8f6f" fill-opacity="0.9"/>
+<rect x="417" y="153" width="38" height="34" rx="4" fill="#7c8f6f" fill-opacity="0.9"/>
+<text xml:space="preserve" x="436.0" y="212.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#161f34" text-anchor="middle">B</text>
+<text xml:space="preserve" x="480.0" y="62.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#161f34" text-anchor="middle">Q04</text>
+<rect x="461" y="73" width="38" height="34" rx="4" fill="#0066cc" fill-opacity="0.35"/>
+<rect x="461" y="113" width="38" height="34" rx="4" fill="#0066cc" fill-opacity="0.35"/>
+<rect x="461" y="153" width="38" height="34" rx="4" fill="#0066cc" fill-opacity="0.35"/>
+<text xml:space="preserve" x="480.0" y="212.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#161f34" text-anchor="middle">-</text>
+<text xml:space="preserve" x="524.0" y="62.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#161f34" text-anchor="middle">Q05</text>
+<rect x="505" y="73" width="38" height="34" rx="4" fill="#0066cc" fill-opacity="0.35"/>
+<rect x="505" y="113" width="38" height="34" rx="4" fill="#7c8f6f" fill-opacity="0.9"/>
+<rect x="505" y="153" width="38" height="34" rx="4" fill="#0066cc" fill-opacity="0.35"/>
+<text xml:space="preserve" x="524.0" y="212.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#161f34" text-anchor="middle">B</text>
+<text xml:space="preserve" x="568.0" y="62.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#161f34" text-anchor="middle">Q07</text>
+<rect x="549" y="73" width="38" height="34" rx="4" fill="#0066cc" fill-opacity="0.35"/>
+<rect x="549" y="113" width="38" height="34" rx="4" fill="#7c8f6f" fill-opacity="0.9"/>
+<rect x="549" y="153" width="38" height="34" rx="4" fill="#7c8f6f" fill-opacity="0.9"/>
+<text xml:space="preserve" x="568.0" y="212.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#161f34" text-anchor="middle">B</text>
+<text xml:space="preserve" x="612.0" y="62.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#161f34" text-anchor="middle">Q10</text>
+<rect x="593" y="73" width="38" height="34" rx="4" fill="#0066cc" fill-opacity="0.35"/>
+<rect x="593" y="113" width="38" height="34" rx="4" fill="#7c8f6f" fill-opacity="0.9"/>
+<rect x="593" y="153" width="38" height="34" rx="4" fill="#7c8f6f" fill-opacity="0.9"/>
+<text xml:space="preserve" x="612.0" y="212.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#161f34" text-anchor="middle">B</text>
+<text xml:space="preserve" x="656.0" y="62.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#161f34" text-anchor="middle">M1</text>
+<rect x="637" y="73" width="38" height="34" rx="4" fill="#0066cc" fill-opacity="0.35"/>
+<rect x="637" y="113" width="38" height="34" rx="4" fill="#7c8f6f" fill-opacity="0.9"/>
+<rect x="637" y="153" width="38" height="34" rx="4" fill="#7c8f6f" fill-opacity="0.9"/>
+<text xml:space="preserve" x="656.0" y="212.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#161f34" text-anchor="middle">B</text>
+<text xml:space="preserve" x="700.0" y="62.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#161f34" text-anchor="middle">M2</text>
+<rect x="681" y="73" width="38" height="34" rx="4" fill="#0066cc" fill-opacity="0.35"/>
+<rect x="681" y="113" width="38" height="34" rx="4" fill="#0066cc" fill-opacity="0.35"/>
+<rect x="681" y="153" width="38" height="34" rx="4" fill="#0066cc" fill-opacity="0.35"/>
+<text xml:space="preserve" x="700.0" y="212.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#161f34" text-anchor="middle">-</text>
+<text xml:space="preserve" x="744.0" y="62.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#161f34" text-anchor="middle">M3</text>
+<rect x="725" y="73" width="38" height="34" rx="4" fill="#0066cc" fill-opacity="0.35"/>
+<rect x="725" y="113" width="38" height="34" rx="4" fill="#7c8f6f" fill-opacity="0.9"/>
+<rect x="725" y="153" width="38" height="34" rx="4" fill="#0066cc" fill-opacity="0.35"/>
+<text xml:space="preserve" x="744.0" y="212.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#161f34" text-anchor="middle">B</text>
+<text xml:space="preserve" x="788.0" y="62.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#161f34" text-anchor="middle">M4</text>
+<rect x="769" y="73" width="38" height="34" rx="4" fill="#0066cc" fill-opacity="0.35"/>
+<rect x="769" y="113" width="38" height="34" rx="4" fill="#0066cc" fill-opacity="0.35"/>
+<rect x="769" y="153" width="38" height="34" rx="4" fill="#7c8f6f" fill-opacity="0.9"/>
+<text xml:space="preserve" x="788.0" y="212.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#161f34" text-anchor="middle">C</text>
+<text xml:space="preserve" x="140.0" y="95.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#161f34" text-anchor="end">A no retrieval</text>
+<text xml:space="preserve" x="140.0" y="135.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#161f34" text-anchor="end">B single-step</text>
+<text xml:space="preserve" x="140.0" y="175.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#161f34" text-anchor="end">C multi-step</text>
+<text xml:space="preserve" x="140.0" y="212.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#4f5d73" text-anchor="end">label</text>
+<line x1="150" y1="48" x2="150" y2="220" stroke="#161f34" stroke-dasharray="4,3"/>
+<text xml:space="preserve" x="154.0" y="240.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="start">intended simple</text>
+<line x1="370" y1="48" x2="370" y2="220" stroke="#161f34" stroke-dasharray="4,3"/>
+<text xml:space="preserve" x="374.0" y="240.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="start">intended moderate</text>
+<line x1="634" y1="48" x2="634" y2="220" stroke="#161f34" stroke-dasharray="4,3"/>
+<text xml:space="preserve" x="638.0" y="240.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#4f5d73" text-anchor="start">intended complex</text>
+</svg>
