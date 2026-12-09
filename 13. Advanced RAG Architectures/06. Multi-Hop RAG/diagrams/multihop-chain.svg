@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 300" width="860" height="300" role="img" aria-labelledby="multihop-chain-title multihop-chain-desc">
+<title id="multihop-chain-title">The evidence chain for M1 found by code bridges</title>
+<desc id="multihop-chain-desc">Real run: hop 1 searches with the question, every later hop searches the new names (BM25). Single-shot Top-3 stops at N01.</desc>
+<rect width="860" height="300" fill="#ffffff"/>
+<rect x="0.5" y="0.5" width="859" height="299" rx="8" fill="none" stroke="#cecfcf"/>
+<text xml:space="preserve" x="24.0" y="32.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#161f34" text-anchor="start">M1: company -&gt; town -&gt; country -&gt; rule</text>
+<text xml:space="preserve" x="30.0" y="96.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#4f5d73" text-anchor="start">hop 1: the question</text>
+<rect x="30" y="110" width="250" height="108" rx="8" fill="#f3f3f4" stroke="#7c8f6f" stroke-width="1.6"/>
+<text xml:space="preserve" x="42.0" y="132.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#161f34" text-anchor="start">N01</text>
+<text xml:space="preserve" x="42.0" y="154.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#161f34" text-anchor="start">Nordwerk GmbH operates its</text>
+<text xml:space="preserve" x="42.0" y="171.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#161f34" text-anchor="start">largest factory in Tres Cantos.</text>
+<line x1="284" y1="156" x2="308" y2="156" stroke="#161f34" stroke-width="1.6"/>
+<polygon points="316,156 306,151 306,161" fill="#161f34"/>
+<text xml:space="preserve" x="320.0" y="96.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#4f5d73" text-anchor="start">hop 2: "Tres Cantos"</text>
+<rect x="320" y="110" width="250" height="108" rx="8" fill="#f3f3f4" stroke="#7c8f6f" stroke-width="1.6"/>
+<text xml:space="preserve" x="332.0" y="132.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#161f34" text-anchor="start">N02</text>
+<text xml:space="preserve" x="332.0" y="154.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#161f34" text-anchor="start">Tres Cantos is a town near</text>
+<text xml:space="preserve" x="332.0" y="171.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#161f34" text-anchor="start">Madrid in Spain.</text>
+<line x1="574" y1="156" x2="598" y2="156" stroke="#161f34" stroke-width="1.6"/>
+<polygon points="606,156 596,151 596,161" fill="#161f34"/>
+<text xml:space="preserve" x="610.0" y="96.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#4f5d73" text-anchor="start">hop 3: "Spain"</text>
+<rect x="610" y="110" width="250" height="108" rx="8" fill="#f3f3f4" stroke="#0066cc" stroke-width="1.6"/>
+<text xml:space="preserve" x="622.0" y="132.0" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#161f34" text-anchor="start">N03</text>
+<text xml:space="preserve" x="622.0" y="154.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#161f34" text-anchor="start">In Spain, Regulation W-12</text>
+<text xml:space="preserve" x="622.0" y="171.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#161f34" text-anchor="start">applies to sites that use more</text>
+<text xml:space="preserve" x="622.0" y="188.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#161f34" text-anchor="start">than 10,000 m3 of water per</text>
+<text xml:space="preserve" x="622.0" y="205.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#161f34" text-anchor="start">year.</text>
+<text xml:space="preserve" x="30.0" y="250.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#161f34" text-anchor="start">Answer: "Regulation W-12 applies in Spain, where Nordwerk GmbH operates its largest factory."</text>
+<text xml:space="preserve" x="30.0" y="272.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4f5d73" text-anchor="start">Every LLM-driven variant stopped after hop 1: the 3B model named "ILO" or asked for the country directly.</text>
+</svg>
