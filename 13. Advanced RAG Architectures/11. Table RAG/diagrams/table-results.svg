@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 270" width="860" height="270" role="img" aria-labelledby="table-results-title table-results-desc">
+<title id="table-results-title">Right or wrong per question type for three Table RAG approaches</title>
+<desc id="table-results-desc">Real run: 40-row site table and a threshold table; llama3.2 answers from the prompt, SQL computes in the template pipeline.</desc>
+<rect width="860" height="270" fill="#ffffff"/>
+<rect x="0.5" y="0.5" width="859" height="269" rx="8" fill="none" stroke="#cecfcf"/>
+<text xml:space="preserve" x="24.0" y="32.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#161f34" text-anchor="start">Lookups are easy, counts, sums and joins are not</text>
+<text xml:space="preserve" x="270.0" y="62.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#161f34" text-anchor="middle">lookup</text>
+<text xml:space="preserve" x="370.0" y="62.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#161f34" text-anchor="middle">lookup</text>
+<text xml:space="preserve" x="470.0" y="62.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#161f34" text-anchor="middle">count</text>
+<text xml:space="preserve" x="570.0" y="62.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#161f34" text-anchor="middle">sum</text>
+<text xml:space="preserve" x="670.0" y="62.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#161f34" text-anchor="middle">max</text>
+<text xml:space="preserve" x="770.0" y="62.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#161f34" text-anchor="middle">join</text>
+<text xml:space="preserve" x="208.0" y="98.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#161f34" text-anchor="end">whole table in prompt</text>
+<rect x="224" y="74" width="92" height="38" rx="5" fill="#7c8f6f" fill-opacity="0.9"/>
+<text xml:space="preserve" x="270.0" y="98.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#161f34" text-anchor="middle">right</text>
+<rect x="324" y="74" width="92" height="38" rx="5" fill="#7c8f6f" fill-opacity="0.9"/>
+<text xml:space="preserve" x="370.0" y="98.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#161f34" text-anchor="middle">right</text>
+<rect x="424" y="74" width="92" height="38" rx="5" fill="#0066cc" fill-opacity="0.3"/>
+<text xml:space="preserve" x="470.0" y="98.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#161f34" text-anchor="middle">wrong</text>
+<rect x="524" y="74" width="92" height="38" rx="5" fill="#0066cc" fill-opacity="0.3"/>
+<text xml:space="preserve" x="570.0" y="98.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#161f34" text-anchor="middle">wrong</text>
+<rect x="624" y="74" width="92" height="38" rx="5" fill="#0066cc" fill-opacity="0.3"/>
+<text xml:space="preserve" x="670.0" y="98.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#161f34" text-anchor="middle">wrong</text>
+<rect x="724" y="74" width="92" height="38" rx="5" fill="#0066cc" fill-opacity="0.3"/>
+<text xml:space="preserve" x="770.0" y="98.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#161f34" text-anchor="middle">wrong</text>
+<text xml:space="preserve" x="208.0" y="144.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#161f34" text-anchor="end">row retrieval (Top-5)</text>
+<rect x="224" y="120" width="92" height="38" rx="5" fill="#0066cc" fill-opacity="0.3"/>
+<text xml:space="preserve" x="270.0" y="144.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#161f34" text-anchor="middle">wrong</text>
+<rect x="324" y="120" width="92" height="38" rx="5" fill="#7c8f6f" fill-opacity="0.9"/>
+<text xml:space="preserve" x="370.0" y="144.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#161f34" text-anchor="middle">right</text>
+<rect x="424" y="120" width="92" height="38" rx="5" fill="#0066cc" fill-opacity="0.3"/>
+<text xml:space="preserve" x="470.0" y="144.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#161f34" text-anchor="middle">wrong</text>
+<rect x="524" y="120" width="92" height="38" rx="5" fill="#0066cc" fill-opacity="0.3"/>
+<text xml:space="preserve" x="570.0" y="144.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#161f34" text-anchor="middle">wrong</text>
+<rect x="624" y="120" width="92" height="38" rx="5" fill="#0066cc" fill-opacity="0.3"/>
+<text xml:space="preserve" x="670.0" y="144.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#161f34" text-anchor="middle">wrong</text>
+<rect x="724" y="120" width="92" height="38" rx="5" fill="#0066cc" fill-opacity="0.3"/>
+<text xml:space="preserve" x="770.0" y="144.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#161f34" text-anchor="middle">wrong</text>
+<text xml:space="preserve" x="208.0" y="190.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#161f34" text-anchor="end">schema + SQL template</text>
+<rect x="224" y="166" width="92" height="38" rx="5" fill="#7c8f6f" fill-opacity="0.9"/>
+<text xml:space="preserve" x="270.0" y="190.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#161f34" text-anchor="middle">right</text>
+<rect x="324" y="166" width="92" height="38" rx="5" fill="#7c8f6f" fill-opacity="0.9"/>
+<text xml:space="preserve" x="370.0" y="190.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#161f34" text-anchor="middle">right</text>
+<rect x="424" y="166" width="92" height="38" rx="5" fill="#7c8f6f" fill-opacity="0.9"/>
+<text xml:space="preserve" x="470.0" y="190.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#161f34" text-anchor="middle">right</text>
+<rect x="524" y="166" width="92" height="38" rx="5" fill="#7c8f6f" fill-opacity="0.9"/>
+<text xml:space="preserve" x="570.0" y="190.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#161f34" text-anchor="middle">right</text>
+<rect x="624" y="166" width="92" height="38" rx="5" fill="#7c8f6f" fill-opacity="0.9"/>
+<text xml:space="preserve" x="670.0" y="190.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#161f34" text-anchor="middle">right</text>
+<rect x="724" y="166" width="92" height="38" rx="5" fill="#7c8f6f" fill-opacity="0.9"/>
+<text xml:space="preserve" x="770.0" y="190.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#161f34" text-anchor="middle">right</text>
+</svg>

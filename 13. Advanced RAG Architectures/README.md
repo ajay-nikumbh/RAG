@@ -2,7 +2,7 @@
 
 # 13 · Advanced RAG Architectures
 
-<img src="https://img.shields.io/badge/Chapters-12-6366F1?style=for-the-badge" alt="chapters"/> <img src="https://img.shields.io/badge/Notes%20done-10-10B981?style=for-the-badge" alt="done"/>
+<img src="https://img.shields.io/badge/Chapters-12-6366F1?style=for-the-badge" alt="chapters"/> <img src="https://img.shields.io/badge/Notes%20done-11-10B981?style=for-the-badge" alt="done"/>
 
 **Corrective, self-reflective, agentic, graph, multimodal and structured-data RAG.**
 
@@ -51,7 +51,7 @@ flowchart TB
 <tr><td align="center">08</td><td><a href="08.%20Graph%20RAG/notes/08.%20Graph%20RAG.md"><b>Graph RAG</b></a></td><td>Knowledge graphs, community detection, local vs global search</td><td align="center">Medium</td><td align="center"><a href="08.%20Graph%20RAG/notes/08.%20Graph%20RAG.md">Read</a></td><td align="center">-</td><td align="center">Done</td></tr>
 <tr><td align="center">09</td><td><a href="09.%20Knowledge%20Graph%20and%20RAG/notes/09.%20Knowledge%20Graph%20and%20RAG.md"><b>Knowledge Graph and RAG</b></a></td><td>Entity linking, Cypher/SPARQL, hybrid vector + graph retrieval</td><td align="center">Medium</td><td align="center"><a href="09.%20Knowledge%20Graph%20and%20RAG/notes/09.%20Knowledge%20Graph%20and%20RAG.md">Read</a></td><td align="center">-</td><td align="center">Done</td></tr>
 <tr><td align="center">10</td><td><a href="10.%20Multimodal%20RAG/notes/10.%20Multimodal%20RAG.md"><b>Multimodal RAG</b></a></td><td>Text + images, CLIP-style embeddings, vision-language retrieval</td><td align="center">Medium</td><td align="center"><a href="10.%20Multimodal%20RAG/notes/10.%20Multimodal%20RAG.md">Read</a></td><td align="center">-</td><td align="center">Done</td></tr>
-<tr><td align="center">11</td><td><b>Table RAG</b></td><td>Why serialization alone fails on numeric tables, and what to do instead</td><td align="center">Medium</td><td align="center">-</td><td align="center">-</td><td align="center">Planned</td></tr>
+<tr><td align="center">11</td><td><a href="11.%20Table%20RAG/notes/11.%20Table%20RAG.md"><b>Table RAG</b></a></td><td>Why serialization alone fails on numeric tables, and what to do instead</td><td align="center">Medium</td><td align="center"><a href="11.%20Table%20RAG/notes/11.%20Table%20RAG.md">Read</a></td><td align="center">-</td><td align="center">Done</td></tr>
 <tr><td align="center">12</td><td><b>Text-to-SQL and RAG</b></td><td>Schema retrieval, SQL generation, grounding results back to natural language</td><td align="center">Medium</td><td align="center">-</td><td align="center">-</td><td align="center">Planned</td></tr>
 </tbody>
 </table>
