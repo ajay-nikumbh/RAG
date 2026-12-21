@@ -8,7 +8,7 @@
 
 </div>
 
-<p align="center"><a href="../03.%20Data%20Ingestion/README.md">Previous group: 03 Data Ingestion</a> | <a href="../README.md">Home</a> | <a href="../05.%20Sparse%20Retrieval/README.md">Next group: 05 Sparse Retrieval</a></p>
+<p align="center"><a href="../03.%20Data%20Ingestion/README.md">Previous group: 03 Data Ingestion</a> | <a href="../README.md">Home</a> | <a href="../05.%20Embeddings/README.md">Next group: 05 Embeddings</a></p>
 
 ## Learning flow
 

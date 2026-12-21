@@ -8,7 +8,7 @@
 
 </div>
 
-<p align="center"><a href="../15.%20Metadata%20Indexing%20and%20Filtering/README.md">Previous: 04.15 Metadata Indexing and Filtering</a> | <a href="../../README.md">Home</a> | <a href="../README.md">Group 04: Chunking and Metadata</a> | <a href="../../05.%20Sparse%20Retrieval/01.%20Inverted%20Index%20Fundamentals/README.md">Next: 05.01 Inverted Index Fundamentals</a></p>
+<p align="center"><a href="../15.%20Metadata%20Indexing%20and%20Filtering/README.md">Previous: 04.15 Metadata Indexing and Filtering</a> | <a href="../../README.md">Home</a> | <a href="../README.md">Group 04: Chunking and Metadata</a> | <a href="../../05.%20Embeddings/01.%20From%20Bag%20of%20Words%20to%20Embeddings/README.md">Next: 05.01 From Bag of Words to Embeddings</a></p>
 
 ## Chapter files
 

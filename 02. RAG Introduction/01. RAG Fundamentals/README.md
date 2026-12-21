@@ -8,7 +8,7 @@
 
 </div>
 
-<p align="center"><a href="../../01.%20NLP%20Basics%20for%20RAG/07.%20LLM%20Basics%20for%20RAG/README.md">Previous: 01.07 LLM Basics for RAG</a> | <a href="../../README.md">Home</a> | <a href="../README.md">Group 02: RAG Introduction</a> | <a href="notebooks/01.%20RAG%20Fundamentals.ipynb">Notebook</a> | <a href="../02.%20What%20is%20Hybrid%20Search%20RAG/README.md">Next: 02.02 What is Hybrid Search RAG</a></p>
+<p align="center"><a href="../../01.%20NLP%20Basics%20for%20RAG/03.%20LLM%20Basics%20for%20RAG/README.md">Previous: 01.03 LLM Basics for RAG</a> | <a href="../../README.md">Home</a> | <a href="../README.md">Group 02: RAG Introduction</a> | <a href="notebooks/01.%20RAG%20Fundamentals.ipynb">Notebook</a> | <a href="../02.%20What%20is%20Hybrid%20Search%20RAG/README.md">Next: 02.02 What is Hybrid Search RAG</a></p>
 
 ## Chapter files
 

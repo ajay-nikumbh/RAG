@@ -8,7 +8,7 @@
 
 </div>
 
-<p align="center"><a href="../01.%20Text%20Preprocessing%20for%20Retrieval/README.md">Previous: 01.01 Text Preprocessing for Retrieval</a> | <a href="../../README.md">Home</a> | <a href="../README.md">Group 01: NLP Basics for RAG</a> | <a href="notes/02.%20Tokens%20and%20Tokenization.md">Notes</a> | <a href="../03.%20From%20Bag%20of%20Words%20to%20Embeddings/README.md">Next: 01.03 From Bag of Words to Embeddings</a></p>
+<p align="center"><a href="../01.%20Text%20Preprocessing%20for%20Retrieval/README.md">Previous: 01.01 Text Preprocessing for Retrieval</a> | <a href="../../README.md">Home</a> | <a href="../README.md">Group 01: NLP Basics for RAG</a> | <a href="notes/02.%20Tokens%20and%20Tokenization.md">Notes</a> | <a href="../03.%20LLM%20Basics%20for%20RAG/README.md">Next: 01.03 LLM Basics for RAG</a></p>
 
 ## Chapter files
 
