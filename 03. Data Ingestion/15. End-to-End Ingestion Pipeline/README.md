@@ -8,7 +8,7 @@
 
 </div>
 
-<p align="center"><a href="../14.%20Validation%20and%20Observability/README.md">Previous: 03.14 Validation and Observability</a> | <a href="../../README.md">Home</a> | <a href="../README.md">Group 03: Data Ingestion</a> | <a href="../../04.%20Chunking%20and%20Metadata/01.%20Document%20Chunking/README.md">Next: 04.01 Document Chunking</a></p>
+<p align="center"><a href="../14.%20Validation%20and%20Observability/README.md">Previous: 03.14 Validation and Observability</a> | <a href="../../README.md">Home</a> | <a href="../README.md">Group 03: Data Ingestion</a> | <a href="../../04.%20Chunking%20and%20Metadata/01.%20Document%20Chunking%20Fundamentals/README.md">Next: 04.01 Document Chunking Fundamentals</a></p>
 
 ## Chapter files
 

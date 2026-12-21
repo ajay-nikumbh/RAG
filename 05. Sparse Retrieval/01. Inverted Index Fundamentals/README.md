@@ -8,7 +8,7 @@
 
 </div>
 
-<p align="center"><a href="../../04.%20Chunking%20and%20Metadata/04.%20Field-Aware%20Search/README.md">Previous: 04.04 Field-Aware Search</a> | <a href="../../README.md">Home</a> | <a href="../README.md">Group 05: Sparse Retrieval</a> | <a href="notes/01.%20Inverted%20Index%20Fundamentals.md">Notes</a> | <a href="../02.%20TF-IDF/README.md">Next: 05.02 TF-IDF</a></p>
+<p align="center"><a href="../../04.%20Chunking%20and%20Metadata/16.%20Field-Aware%20Search/README.md">Previous: 04.16 Field-Aware Search</a> | <a href="../../README.md">Home</a> | <a href="../README.md">Group 05: Sparse Retrieval</a> | <a href="notes/01.%20Inverted%20Index%20Fundamentals.md">Notes</a> | <a href="../02.%20TF-IDF/README.md">Next: 05.02 TF-IDF</a></p>
 
 
 ## Chapter files
