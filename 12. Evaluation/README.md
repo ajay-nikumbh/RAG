@@ -2,7 +2,7 @@
 
 # 12 · Evaluation
 
-<img src="https://img.shields.io/badge/Chapters-21-6366F1?style=for-the-badge" alt="chapters"/> <img src="https://img.shields.io/badge/Notes%20done-20-10B981?style=for-the-badge" alt="done"/>
+<img src="https://img.shields.io/badge/Chapters-21-6366F1?style=for-the-badge" alt="chapters"/> <img src="https://img.shields.io/badge/Notes%20done-21-10B981?style=for-the-badge" alt="done"/>
 
 **Measuring retrieval and generation, and finding where a wrong answer came from.**
 
@@ -79,6 +79,6 @@ flowchart TB
 <tr><td align="center">18</td><td><a href="18.%20Synthetic%20Evaluation%20Datasets/notes/18.%20Synthetic%20Evaluation%20Datasets.md"><b>Synthetic Evaluation Datasets</b></a></td><td>Generating ground truth, hard negatives, evaluation-set design</td><td align="center">Medium</td><td align="center"><a href="18.%20Synthetic%20Evaluation%20Datasets/notes/18.%20Synthetic%20Evaluation%20Datasets.md">Read</a></td><td align="center">-</td><td align="center">Done</td></tr>
 <tr><td align="center">19</td><td><a href="19.%20Synthetic%20Evaluation%20Datasets%20Numericals/notes/19.%20Synthetic%20Evaluation%20Datasets%20Numericals.md"><b>Synthetic Evaluation Datasets Numericals</b></a></td><td>Easy, medium and hard numerical problems on golden and synthetic datasets, plus frequently asked interview and OA problems, each with a step-by-step solution</td><td align="center">Medium</td><td align="center"><a href="19.%20Synthetic%20Evaluation%20Datasets%20Numericals/notes/19.%20Synthetic%20Evaluation%20Datasets%20Numericals.md">Read</a></td><td align="center">-</td><td align="center">Done</td></tr>
 <tr><td align="center">20</td><td><a href="20.%20Failure%20Analysis%20and%20Retrieval%20Debugging/notes/20.%20Failure%20Analysis%20and%20Retrieval%20Debugging.md"><b>Failure Analysis and Retrieval Debugging</b></a></td><td>Attributing a wrong answer to ingestion, retrieval or generation; retrieval debugging; Failure modes, diagnostic logging per stage, debugging retrieval</td><td align="center">High</td><td align="center"><a href="20.%20Failure%20Analysis%20and%20Retrieval%20Debugging/notes/20.%20Failure%20Analysis%20and%20Retrieval%20Debugging.md">Read</a></td><td align="center">-</td><td align="center">Done</td></tr>
-<tr><td align="center">21</td><td><b>Failure Analysis and Retrieval Debugging Numericals</b></td><td>Easy, medium and hard numerical problems on failure analysis, plus frequently asked interview and OA problems, each with a step-by-step solution</td><td align="center">Medium</td><td align="center">-</td><td align="center">-</td><td align="center">Planned</td></tr>
+<tr><td align="center">21</td><td><a href="21.%20Failure%20Analysis%20and%20Retrieval%20Debugging%20Numericals/notes/21.%20Failure%20Analysis%20and%20Retrieval%20Debugging%20Numericals.md"><b>Failure Analysis and Retrieval Debugging Numericals</b></a></td><td>Easy, medium and hard numerical problems on failure analysis, plus frequently asked interview and OA problems, each with a step-by-step solution</td><td align="center">Medium</td><td align="center"><a href="21.%20Failure%20Analysis%20and%20Retrieval%20Debugging%20Numericals/notes/21.%20Failure%20Analysis%20and%20Retrieval%20Debugging%20Numericals.md">Read</a></td><td align="center">-</td><td align="center">Done</td></tr>
 </tbody>
 </table>
