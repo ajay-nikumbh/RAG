@@ -1,14 +1,14 @@
 <div align="center">
 
-# 10.04 · LLM-Based Reranking
+# 10.05 · LLM-Based Reranking Pointwise and Pairwise
 
 <img src="https://img.shields.io/badge/10%20%C2%B7%20Reranking-6366F1?style=for-the-badge" alt="group"/> <img src="https://img.shields.io/badge/Status-Planned-94A3B8?style=for-the-badge" alt="status"/>
 
-**Pointwise, pairwise and listwise LLM reranking, token cost, latency.**
+**Yes/no relevance probabilities, graded scores, pairwise preference prompts, position bias and cost.**
 
 </div>
 
-<p align="center"><a href="../03.%20Cross-Encoder%20Reranking/README.md">Previous: 10.03 Cross-Encoder Reranking</a> | <a href="../../README.md">Home</a> | <a href="../README.md">Group 10: Reranking</a> | <a href="../../11.%20Context%20and%20Generation/01.%20Context%20Construction/README.md">Next: 11.01 Context Construction</a></p>
+<p align="center"><a href="../04.%20Late%20Interaction%20Reranking%20ColBERT/README.md">Previous: 10.04 Late Interaction Reranking ColBERT</a> | <a href="../../README.md">Home</a> | <a href="../README.md">Group 10: Reranking</a> | <a href="../06.%20LLM%20Listwise%20Reranking/README.md">Next: 10.06 LLM Listwise Reranking</a></p>
 
 ## Chapter files
 

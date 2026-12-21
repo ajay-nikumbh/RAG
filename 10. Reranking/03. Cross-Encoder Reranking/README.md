@@ -8,7 +8,7 @@
 
 </div>
 
-<p align="center"><a href="../02.%20Bi-Encoder%20vs%20Cross-Encoder/README.md">Previous: 10.02 Bi-Encoder vs Cross-Encoder</a> | <a href="../../README.md">Home</a> | <a href="../README.md">Group 10: Reranking</a> | <a href="../04.%20LLM-Based%20Reranking/README.md">Next: 10.04 LLM-Based Reranking</a></p>
+<p align="center"><a href="../02.%20Bi-Encoder%20vs%20Cross-Encoder/README.md">Previous: 10.02 Bi-Encoder vs Cross-Encoder</a> | <a href="../../README.md">Home</a> | <a href="../README.md">Group 10: Reranking</a> | <a href="../04.%20Late%20Interaction%20Reranking%20ColBERT/README.md">Next: 10.04 Late Interaction Reranking ColBERT</a></p>
 
 ## Chapter files
 

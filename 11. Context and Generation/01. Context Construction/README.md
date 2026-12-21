@@ -8,7 +8,7 @@
 
 </div>
 
-<p align="center"><a href="../../10.%20Reranking/04.%20LLM-Based%20Reranking/README.md">Previous: 10.04 LLM-Based Reranking</a> | <a href="../../README.md">Home</a> | <a href="../README.md">Group 11: Context and Generation</a> | <a href="../02.%20Contextual%20Compression/README.md">Next: 11.02 Contextual Compression</a></p>
+<p align="center"><a href="../../10.%20Reranking/13.%20Choosing%20and%20Evaluating%20Rerankers/README.md">Previous: 10.13 Choosing and Evaluating Rerankers</a> | <a href="../../README.md">Home</a> | <a href="../README.md">Group 11: Context and Generation</a> | <a href="../02.%20Contextual%20Compression/README.md">Next: 11.02 Contextual Compression</a></p>
 
 ## Chapter files
 
