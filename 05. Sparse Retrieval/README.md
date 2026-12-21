@@ -8,7 +8,7 @@
 
 </div>
 
-<p align="center"><a href="../04.%20Chunking%20and%20Metadata/README.md">Previous group: 04 Chunking and Metadata</a> | <a href="../README.md">Home</a> | <a href="../06.%20Dense%20Retrieval%20and%20Vector%20Search/README.md">Next group: 06 Dense Retrieval and Vector Search</a></p>
+<p align="center"><a href="../04.%20Chunking%20and%20Metadata/README.md">Previous group: 04 Chunking and Metadata</a> | <a href="../README.md">Home</a> | <a href="../06.%20Dense%20Retrieval/README.md">Next group: 06 Dense Retrieval</a></p>
 
 ## Learning flow
 

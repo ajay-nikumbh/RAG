@@ -8,7 +8,7 @@
 
 </div>
 
-<p align="center"><a href="../05.%20Sparse%20Neural%20Retrieval/README.md">Previous: 05.05 Sparse Neural Retrieval</a> | <a href="../../README.md">Home</a> | <a href="../README.md">Group 05: Sparse Retrieval</a> | <a href="../../06.%20Dense%20Retrieval%20and%20Vector%20Search/01.%20Dense%20Vector%20Retrieval/README.md">Next: 06.01 Dense Vector Retrieval</a></p>
+<p align="center"><a href="../05.%20Sparse%20Neural%20Retrieval/README.md">Previous: 05.05 Sparse Neural Retrieval</a> | <a href="../../README.md">Home</a> | <a href="../README.md">Group 05: Sparse Retrieval</a> | <a href="../../06.%20Dense%20Retrieval/01.%20Dense%20Vector%20Retrieval/README.md">Next: 06.01 Dense Vector Retrieval</a></p>
 
 ## Chapter files
 
